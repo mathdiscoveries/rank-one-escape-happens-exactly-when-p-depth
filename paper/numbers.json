@@ -1,0 +1,133 @@
+{
+  "checks": [
+    {
+      "detail": "40 random starts, log(1 + t) = 18, tolerance 1e-3",
+      "name": "p = 2: random starts end in the top direction",
+      "ok": true
+    },
+    {
+      "detail": "formula for P*, rounded to three digits",
+      "name": "p = 6: singular values of the limit",
+      "ok": true
+    },
+    {
+      "detail": "40 random starts with F > s1, log(1 + t) = 18, tolerance 1e-3",
+      "name": "p = 6: starts with F > s1 end in rank two",
+      "ok": true
+    },
+    {
+      "detail": "10 random starts of size 1e-6, computed times up to 1, tolerance 0.05",
+      "name": "p = 2: the full flow follows the top direction",
+      "ok": true
+    },
+    {
+      "detail": "the same 10 runs at time 1, tolerance 0.05",
+      "name": "p = 2: both residual values are close to s2",
+      "ok": true
+    },
+    {
+      "detail": "p = 1.5, 2 and 2.5, central differences, tolerance 1e-6",
+      "name": "eigenvalue (L - 1)/(p - 1)",
+      "ok": true
+    },
+    {
+      "detail": "log(1 + t) = 13, tolerance 1e-3",
+      "name": "p = 2: the aligned run ends in the second direction",
+      "ok": true
+    },
+    {
+      "detail": "log(1 + t) = 13, tolerance 1e-3",
+      "name": "p = 2: the turned run ends in the first direction",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "angle",
+      "note": "input_param: turned last layer",
+      "raw": "$0.05$"
+    },
+    {
+      "key": "entry",
+      "note": "input_param: aligned layers",
+      "raw": "$0.3$"
+    },
+    {
+      "key": "small",
+      "note": "input_param: small start",
+      "raw": "$0.001$"
+    },
+    {
+      "key": "tiny",
+      "note": "input_param: starts of the full flow",
+      "raw": "$10^{-6}$"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "angle": {
+      "auxiliary": false,
+      "key": "angle",
+      "note": "input_param: turned last layer",
+      "ratio": null,
+      "raw": "$0.05$",
+      "tex": "$0.05$",
+      "word": null
+    },
+    "entry": {
+      "auxiliary": false,
+      "key": "entry",
+      "note": "input_param: aligned layers",
+      "ratio": null,
+      "raw": "$0.3$",
+      "tex": "$0.3$",
+      "word": null
+    },
+    "limitone": {
+      "auxiliary": false,
+      "key": "limitone",
+      "note": "",
+      "ratio": null,
+      "raw": "$0.894$",
+      "tex": "$0.894$",
+      "word": null
+    },
+    "limittwo": {
+      "auxiliary": false,
+      "key": "limittwo",
+      "note": "",
+      "ratio": null,
+      "raw": "$0.447$",
+      "tex": "$0.447$",
+      "word": null
+    },
+    "runs": {
+      "auxiliary": false,
+      "key": "runs",
+      "note": "",
+      "ratio": null,
+      "raw": "$40$",
+      "tex": "$40$",
+      "word": null
+    },
+    "small": {
+      "auxiliary": false,
+      "key": "small",
+      "note": "input_param: small start",
+      "ratio": null,
+      "raw": "$0.001$",
+      "tex": "$0.001$",
+      "word": null
+    },
+    "tiny": {
+      "auxiliary": false,
+      "key": "tiny",
+      "note": "input_param: starts of the full flow",
+      "ratio": null,
+      "raw": "$10^{-6}$",
+      "tex": "$10^{-6}$",
+      "word": null
+    }
+  }
+}
