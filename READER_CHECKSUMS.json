@@ -1,0 +1,1082 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "eb460a76135260ef1f327d75982e78f3f18c48dc2fe3ab54bc7d841d5dcbd415",
+      "source_lines": 10,
+      "reader_sha256": "e1386bae486e2bc2add2ca0b8a63dd84a24cf1f11712eb9a161b3a03dd38546c",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "7bf62f5a705d0e576adc1c162f98154f1044789d74c9452441e03299ead647bc",
+      "source_lines": 89,
+      "reader_sha256": "e859fcd41ddebafec643f7ac755af9be611cc39486a7a6b85f53d50f2a4e97b5",
+      "reader_lines": 91,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/AffineIntegrable.lean",
+      "source_sha256": "64607381dd27f92fa5ec365c9145c88f5ef15c334ceaec55bb3d592666f5dbac",
+      "source_lines": 273,
+      "reader_sha256": "64607381dd27f92fa5ec365c9145c88f5ef15c334ceaec55bb3d592666f5dbac",
+      "reader_lines": 273,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "8aadda233f0defd70b2f33e2d99672d5338471ba0090297e7cb2762baa900e46",
+      "dossier_code_sha256": "ddda881c3cce234ef9d6924412c962ad591cd18425487c3054d012810df8d76c",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/AlignMax.lean",
+      "source_sha256": "b14b44d87bc704f5a3faa3449d8a8b56ad23841fa9e44d2549b180ba31cfcbfb",
+      "source_lines": 335,
+      "reader_sha256": "b14b44d87bc704f5a3faa3449d8a8b56ad23841fa9e44d2549b180ba31cfcbfb",
+      "reader_lines": 335,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "032b34c2bbe57422682609f3ba828a1d4852827af5d352e0da85e10ceac006a0",
+      "dossier_code_sha256": "1a7726b632ccba9f3bd33f4a15b0da83a989f59d75b2da3f3ad0134d51f726ac",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/Defs.lean",
+      "source_sha256": "c2215e29f79a0d4f03260cabefa5006de128a1ec38b719857ab89b804edd0320",
+      "source_lines": 142,
+      "reader_sha256": "c2215e29f79a0d4f03260cabefa5006de128a1ec38b719857ab89b804edd0320",
+      "reader_lines": 142,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "2393f456b1e133381ca08072a09ba32d084d504732f6018d9a0e8db8f38ac4be",
+      "dossier_code_sha256": "8142b7fb74140dcfc1ed5d6e1db8e9d33c1674f104cab35a4f9bb9f1c3fdae9c",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "mod_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/EigenMulti.lean",
+      "source_sha256": "5dd3f524d981cf0819db8165750f24da8eb1c3cd42098a5799dc1be16295f18e",
+      "source_lines": 221,
+      "reader_sha256": "5dd3f524d981cf0819db8165750f24da8eb1c3cd42098a5799dc1be16295f18e",
+      "reader_lines": 221,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c8ee392efc355e6e7e84b3d0895630d94ae8017707ace75ae633f72a1f598ce1",
+      "dossier_code_sha256": "695cf6b6a0e40cf1041e9512fa21d64ba7094a0b5fe7f19328b08a2c2fac2536",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/Products.lean",
+      "source_sha256": "28953ebd2df46106fd7f5043cba17214f036386979e66d39dd1b56ba8441bb97",
+      "source_lines": 261,
+      "reader_sha256": "28953ebd2df46106fd7f5043cba17214f036386979e66d39dd1b56ba8441bb97",
+      "reader_lines": 261,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "9a25e6fa10411a93435d751874d9eaa18539a77a84a893471dcdc3dbe48a886e",
+      "dossier_code_sha256": "7bae1bb4391c9dbbd5c3b3ee6b0c51cca73f451a7fab4a49ee5130672572218f",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/Regular.lean",
+      "source_sha256": "65a9b863443dd9fc066ad2335fc40d313fd7af041f63f9491e5dcec911bb258f",
+      "source_lines": 332,
+      "reader_sha256": "65a9b863443dd9fc066ad2335fc40d313fd7af041f63f9491e5dcec911bb258f",
+      "reader_lines": 332,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "1ffd083190a486f1cf6ae531e109453b609e1f3b5d94bb957a8a16e25630bb52",
+      "dossier_code_sha256": "45588be9e9446bd4d556701364d74a40d7458ee5377aa741d8d4714e9fa666cd",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/Schatten.lean",
+      "source_sha256": "9a2f8e72c82665c57e87c8f8851bd6315250a55f35306df341ca1c51ddd23432",
+      "source_lines": 382,
+      "reader_sha256": "9a2f8e72c82665c57e87c8f8851bd6315250a55f35306df341ca1c51ddd23432",
+      "reader_lines": 382,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "84a5720e6066a4e85baf3f91620ef587600f8203bb65ac6e286a5f6371777fb8",
+      "dossier_code_sha256": "cd78f72d8f707171617019fb3fc21533d25193276e4b4c70e8da485cba6ba596",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "mod_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          165,
+          false,
+          "mod_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/Smooth.lean",
+      "source_sha256": "edef7e71e2f393aab721f461cf2c3bdee8e9ad2a16afb58cfa8d28806e34cb5a",
+      "source_lines": 92,
+      "reader_sha256": "edef7e71e2f393aab721f461cf2c3bdee8e9ad2a16afb58cfa8d28806e34cb5a",
+      "reader_lines": 92,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "48cc79354189df805e356ad831b2b79c8633ee3731dc687a1185be8bd0e07a87",
+      "dossier_code_sha256": "0fdd6b9cf0217b8d9642cc13b1a585dd9814b7423d0f99d8102a18a7e39bee5d",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/TrapDet.lean",
+      "source_sha256": "dc9a9d46b2fa9c499501db45e17b4a9f5b7f3797be142db41b18169169952d24",
+      "source_lines": 258,
+      "reader_sha256": "dc9a9d46b2fa9c499501db45e17b4a9f5b7f3797be142db41b18169169952d24",
+      "reader_lines": 258,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "8c4509352cb37846767e13729c19a3f5983adb6f75c021321f5620f7ab7a4e93",
+      "dossier_code_sha256": "e5595b6e17c91b8180c494f9eb230e34f41a8d3aab9e57b7e4eb931d5a657c93",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/TrapOde.lean",
+      "source_sha256": "c382d961cd0cb62311138ad1dceaf90bada82cdf84e0314b5e7d8993221407f9",
+      "source_lines": 423,
+      "reader_sha256": "c382d961cd0cb62311138ad1dceaf90bada82cdf84e0314b5e7d8993221407f9",
+      "reader_lines": 423,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "6c901310aca489028dcfb6f93cfda46685c0d2a171b606976101fa28e5dc3038",
+      "dossier_code_sha256": "9a10290bda4cca74416438e976e18c0148ef873480a9b3982292450ebed0cf2f",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ],
+        [
+          341,
+          false,
+          "decl_doc"
+        ],
+        [
+          343,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/TrapVolume.lean",
+      "source_sha256": "8d7141116c4b625a24db365878059ad31c4f36f00eaeb2f820d83679400e4209",
+      "source_lines": 1256,
+      "reader_sha256": "8d7141116c4b625a24db365878059ad31c4f36f00eaeb2f820d83679400e4209",
+      "reader_lines": 1256,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "2517efa18c719bd121b549d18709af45c5925bbb2ea3913eb61bd5703e009703",
+      "dossier_code_sha256": "f6e3365055d980ad9bc306a378a8ae80080ca97f05491eff97623a185b9c63e9",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          320,
+          false,
+          "decl_doc"
+        ],
+        [
+          355,
+          false,
+          "decl_doc"
+        ],
+        [
+          358,
+          false,
+          "decl_doc"
+        ],
+        [
+          363,
+          false,
+          "decl_doc"
+        ],
+        [
+          365,
+          false,
+          "decl_doc"
+        ],
+        [
+          368,
+          false,
+          "decl_doc"
+        ],
+        [
+          1071,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/Verify.lean",
+      "source_sha256": "ef051de0dbce9e8ff401bd5faa2c52e9866cddb637f1326d46405ac58e0b309d",
+      "source_lines": 1185,
+      "reader_sha256": "ef051de0dbce9e8ff401bd5faa2c52e9866cddb637f1326d46405ac58e0b309d",
+      "reader_lines": 1185,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ab289e7b1ae2b403548982a941ff29c96875a214a3736b072f141dd892d20407",
+      "dossier_code_sha256": "585977987ddf65588f90e64e57c4afe4277260760094e2e80d7c902746e34477",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          23,
+          false,
+          "mod_doc"
+        ],
+        [
+          41,
+          false,
+          "mod_doc"
+        ],
+        [
+          52,
+          false,
+          "mod_doc"
+        ],
+        [
+          61,
+          false,
+          "mod_doc"
+        ],
+        [
+          74,
+          false,
+          "mod_doc"
+        ],
+        [
+          109,
+          false,
+          "mod_doc"
+        ],
+        [
+          124,
+          false,
+          "mod_doc"
+        ],
+        [
+          133,
+          false,
+          "mod_doc"
+        ],
+        [
+          157,
+          false,
+          "mod_doc"
+        ],
+        [
+          174,
+          false,
+          "mod_doc"
+        ],
+        [
+          193,
+          false,
+          "mod_doc"
+        ],
+        [
+          202,
+          false,
+          "mod_doc"
+        ],
+        [
+          229,
+          false,
+          "mod_doc"
+        ],
+        [
+          235,
+          false,
+          "mod_doc"
+        ],
+        [
+          242,
+          false,
+          "mod_doc"
+        ],
+        [
+          249,
+          false,
+          "mod_doc"
+        ],
+        [
+          260,
+          false,
+          "mod_doc"
+        ],
+        [
+          283,
+          false,
+          "mod_doc"
+        ],
+        [
+          299,
+          false,
+          "mod_doc"
+        ],
+        [
+          307,
+          false,
+          "mod_doc"
+        ],
+        [
+          325,
+          false,
+          "mod_doc"
+        ],
+        [
+          331,
+          false,
+          "mod_doc"
+        ],
+        [
+          338,
+          false,
+          "mod_doc"
+        ],
+        [
+          346,
+          false,
+          "mod_doc"
+        ],
+        [
+          355,
+          false,
+          "mod_doc"
+        ],
+        [
+          361,
+          false,
+          "mod_doc"
+        ],
+        [
+          366,
+          false,
+          "mod_doc"
+        ],
+        [
+          371,
+          false,
+          "mod_doc"
+        ],
+        [
+          384,
+          false,
+          "mod_doc"
+        ],
+        [
+          388,
+          false,
+          "mod_doc"
+        ],
+        [
+          390,
+          false,
+          "mod_doc"
+        ],
+        [
+          407,
+          false,
+          "mod_doc"
+        ],
+        [
+          428,
+          false,
+          "mod_doc"
+        ],
+        [
+          460,
+          false,
+          "mod_doc"
+        ],
+        [
+          494,
+          false,
+          "mod_doc"
+        ],
+        [
+          509,
+          false,
+          "mod_doc"
+        ],
+        [
+          515,
+          false,
+          "mod_doc"
+        ],
+        [
+          522,
+          false,
+          "mod_doc"
+        ],
+        [
+          528,
+          false,
+          "mod_doc"
+        ],
+        [
+          530,
+          false,
+          "mod_doc"
+        ],
+        [
+          539,
+          false,
+          "mod_doc"
+        ],
+        [
+          554,
+          false,
+          "mod_doc"
+        ],
+        [
+          602,
+          false,
+          "mod_doc"
+        ],
+        [
+          628,
+          false,
+          "mod_doc"
+        ],
+        [
+          633,
+          false,
+          "mod_doc"
+        ],
+        [
+          663,
+          false,
+          "mod_doc"
+        ],
+        [
+          673,
+          false,
+          "mod_doc"
+        ],
+        [
+          681,
+          false,
+          "mod_doc"
+        ],
+        [
+          690,
+          false,
+          "mod_doc"
+        ],
+        [
+          694,
+          false,
+          "mod_doc"
+        ],
+        [
+          698,
+          false,
+          "mod_doc"
+        ],
+        [
+          711,
+          false,
+          "mod_doc"
+        ],
+        [
+          720,
+          false,
+          "mod_doc"
+        ],
+        [
+          734,
+          false,
+          "mod_doc"
+        ],
+        [
+          753,
+          false,
+          "mod_doc"
+        ],
+        [
+          796,
+          false,
+          "mod_doc"
+        ],
+        [
+          817,
+          false,
+          "mod_doc"
+        ],
+        [
+          831,
+          false,
+          "mod_doc"
+        ],
+        [
+          875,
+          false,
+          "mod_doc"
+        ],
+        [
+          887,
+          false,
+          "mod_doc"
+        ],
+        [
+          906,
+          false,
+          "mod_doc"
+        ],
+        [
+          945,
+          false,
+          "mod_doc"
+        ],
+        [
+          957,
+          false,
+          "mod_doc"
+        ],
+        [
+          960,
+          false,
+          "mod_doc"
+        ],
+        [
+          962,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/fidelity-packet-record.json",
+      "source_sha256": "4d890f695275ee753ed01d8b8ab74b06ab9f4935bad254ceceb83db686f365f4",
+      "source_lines": 155,
+      "reader_sha256": "f1421ae4a8ac9caf69106d034b3aa6d231a0d4dfcdbcb7176d38d12c2fcfe2d7",
+      "reader_lines": 150,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/fidelity.json",
+      "source_sha256": "b6a16f05d917a4e437e585ca0d7c9c9523604c4dee017e1d578d1b48136da1e6",
+      "source_lines": 468,
+      "reader_sha256": "5b654b7f9936e702417e6b6a485db9dd76dfd38d2d3f819f1539bcc89d3a619e",
+      "reader_lines": 451,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "SchattenSteepestFlowDeepLinearNetworksEscapes/receipt.json",
+      "source_sha256": "7189d6d4ea2a3c37a9e5eaa0bed00808dbfbd2dd907e469cb860e837132e4b47",
+      "source_lines": 6610,
+      "reader_sha256": "c1d266272495297238bab7643f8d655119332f8f3b908d3967c568912e90f6c1",
+      "reader_lines": 6196,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "c270771d95b2b65ded34c43bd09a534165335e01c91d5eb5d7411faf2c6287ba",
+      "source_lines": 401,
+      "reader_sha256": "4de15a9aef57fcce28545aaa1f8820b293102972bf6e18f4c487691c94f16040",
+      "reader_lines": 401,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "lean-proof.md",
+      "source_sha256": "1869012548d207e07911d268251a16f3a43ff4583be3354af6a957a845c0d501",
+      "source_lines": 134,
+      "reader_sha256": "6fb5735a535f9bc6a89814680c4c0bf285abc1b635d639925c05c361e50ff0ea",
+      "reader_lines": 134,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/litsearch.md",
+      "source_sha256": "e9e0ca52b97fa680754eb7ad59f32395fc9ab7abd9e23a182574290ca5429a77",
+      "source_lines": 121,
+      "reader_sha256": "2a07bf20e42631c0dea65b0db7d2a2c82e9eec5cd0920841c01062b81566226c",
+      "reader_lines": 123,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/proof.md",
+      "source_sha256": "a149b9c91dcbd07337094b01ad7fd3bde626915adc1cff6ac07022de6d46e2d9",
+      "source_lines": 354,
+      "reader_sha256": "1d371a8be0e8692a4e07550bfc66b16955e8127841470805f174a7e0f9aa9c80",
+      "reader_lines": 356,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

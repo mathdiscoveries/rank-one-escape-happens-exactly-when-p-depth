@@ -1,0 +1,150 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "8c7a0dbff43e9c6f3c54f2523ac2cf33139d99b4322b310302ae59dd751a9e7b",
+    "lake-manifest.json": "36460231fe069c14a07801f4a60284d62f720270e3b1fabfd40c197a8a2c5393",
+    "lakefile.toml": "67d5a613d79cdca060a7f87d48cac120d18cd1f76b509898b84c641bddfcda1b",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "b2e71eb935b4dbbb2912400081c358d733ca0a138b56183b1e226985b30642bb",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.early_flow_is_limit",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.loss",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_any_rank",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_equal",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_two_escape",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.schatten",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.schatten",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_rank_one_threshold",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_threshold",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.small_starts_learn_top",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.velocity",
+        "details": [
+          "deriv"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.early_flow_is_limit": "∃ (L : ℕ) (_ : 2 ≤ L) (h : Fin (L + 1) → ℕ) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (p : NNReal) (_ : 1 < p) (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) (ε : ℕ → ℝ) (W : ℕ → ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) (_ : ∀ (n : ℕ), 0 < ε n) (_ : Filter.Tendsto ε Filter.atTop (nhds 0)) (_ : ∀ (n : ℕ), SchattenSteepestFlowDeepLinearNetworksEscapes.Flow (↑p) M (W n) ∧ W n 0 = ε n • Wbar), True",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.loss_derivative": "∃ (L : ℕ) (h : Fin (L + 1) → ℕ) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (W : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) (l : Fin L) (X : Fin (h l.succ) → Fin (h l.castSucc) → ℝ), True",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape": "∃ (L : ℕ) (_ : 2 ≤ L) (h : Fin (L + 1) → ℕ) (_ : ∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) (p : NNReal) (_ : 1 < p) (_ : p ≤ ↑L) (s₁ : ℝ) (s₂ : ℝ) (_ : s₂ < s₁) (_ : 0 < s₂) (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ) (_ : U.transpose * U = 1) (_ : V.transpose * V = 1) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (_ : M = U * Matrix.diagonal ![s₁, s₂] * V.transpose), True",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_any_rank": "∃ (L : ℕ) (_ : 2 ≤ L) (h : Fin (L + 1) → ℕ) (_ : ∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) (p : NNReal) (_ : 1 < p) (_ : p ≤ 2) (_ : p < ↑L) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (_ : M ≠ 0), True",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_equal": "∃ (L : ℕ) (_ : 2 ≤ L) (h : Fin (L + 1) → ℕ) (_ : ∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) (p : NNReal) (_ : 1 < p) (_ : p < ↑L) (s : ℝ) (_ : 0 < s) (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ) (_ : U.transpose * U = 1) (_ : V.transpose * V = 1) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (_ : M = U * Matrix.diagonal ![s, s] * V.transpose), True",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_two_escape": "∃ (L : ℕ) (_ : 2 ≤ L) (h : Fin (L + 1) → ℕ) (_ : ∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) (p : NNReal) (_ : ↑L < p) (s₁ : ℝ) (s₂ : ℝ) (_ : s₂ ≤ s₁) (_ : 0 < s₂) (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ) (_ : U.transpose * U = 1) (_ : V.transpose * V = 1) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (_ : M = U * Matrix.diagonal ![s₁, s₂] * V.transpose), True",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_rank_one_threshold": "∃ (L : ℕ) (_ : 2 ≤ L) (h : Fin (L + 1) → ℕ) (_ : ∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) (p : NNReal) (_ : 1 < p) (s₁ : ℝ) (s₂ : ℝ) (_ : s₂ < s₁) (_ : 0 < s₂) (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ) (_ : U.transpose * U = 1) (_ : V.transpose * V = 1) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (_ : M = U * Matrix.diagonal ![s₁, s₂] * V.transpose), True",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_threshold": "∃ (L : ℕ) (_ : 2 ≤ L) (h : Fin (L + 1) → ℕ) (_ : ∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) (p : NNReal) (_ : 1 < p) (s₁ : ℝ) (s₂ : ℝ) (_ : s₂ < s₁) (_ : 0 < s₂) (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ) (_ : U.transpose * U = 1) (_ : V.transpose * V = 1) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (_ : M = U * Matrix.diagonal ![s₁, s₂] * V.transpose), True",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.small_starts_learn_top": "∃ (L : ℕ) (_ : 2 ≤ L) (h : Fin (L + 1) → ℕ) (_ : ∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) (p : NNReal) (_ : 1 < p) (_ : p ≤ ↑L) (s₁ : ℝ) (s₂ : ℝ) (_ : s₂ < s₁) (_ : 0 < s₂) (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ) (_ : U.transpose * U = 1) (_ : V.transpose * V = 1) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (_ : M = U * Matrix.diagonal ![s₁, s₂] * V.transpose), True",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.solutions_exist": "∃ (L : ℕ) (_ : 2 ≤ L) (h : Fin (L + 1) → ℕ) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (p : NNReal) (_ : 1 < p) (W₀ : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), True",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.solutions_not_unique": "∃ (L : ℕ) (_ : 2 ≤ L) (h : Fin (L + 1) → ℕ) (_ : ∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) (p : NNReal) (_ : 1 < p) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (_ : M ≠ 0), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.early_flow_is_limit": "f8e4f6e8fbeff52abda31a9445679cb23ce33d08e21939643d6add6f5f4b2e82",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.loss_derivative": "e2e7c8c426d2a8eec8852af500ed8f4f3f36d599890aeb7e74309c6cf76ea21d",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape": "1ccbe050dfdb3f949dfa984aa0e2d3ae47dcc7a91bec14b2991b2343c3bc7ed9",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_any_rank": "f5f45f0188a27a30dc23be0a9c1105121ce9685eb151d64987e3717780cba9cd",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_equal": "b36af2293d54db13b37eaa6e74d0d230ea8793c9c91c8d965272a9483fb797db",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_two_escape": "8b77816d0c08cd18bd0d093b4784fcde6c56739464854ac8cf7c806c6dd3800f",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_rank_one_threshold": "ec47700fb09841c66b0ff0d904a2ba49b6888ab33a007ed32cfbf2f6eefc2db4",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_threshold": "24f6f3500a08f0ab12b851e544aaba6989379dd2bfdf40a98097982443a3480a",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.small_starts_learn_top": "4b4cfa975f2173df4d0472e16a6a1870432cb4163838f7223668c7c65f6fc20e",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.solutions_exist": "d5a9cfe79434a9679801c078df3010570c8a3e0c2e8ce071878927098de15246",
+      "SchattenSteepestFlowDeepLinearNetworksEscapes.solutions_not_unique": "c33e050e472edb8376313bac67bdd68178ace646e3baa76b3ff651f07060f3a8"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "SchattenSteepestFlowDeepLinearNetworksEscapes"
+}

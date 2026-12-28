@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_rank_one_threshold",
+    "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_threshold",
+    "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape",
+    "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_equal",
+    "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_two_escape",
+    "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_any_rank",
+    "SchattenSteepestFlowDeepLinearNetworksEscapes.small_starts_learn_top",
+    "SchattenSteepestFlowDeepLinearNetworksEscapes.loss_derivative",
+    "SchattenSteepestFlowDeepLinearNetworksEscapes.early_flow_is_limit",
+    "SchattenSteepestFlowDeepLinearNetworksEscapes.solutions_exist",
+    "SchattenSteepestFlowDeepLinearNetworksEscapes.solutions_not_unique"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

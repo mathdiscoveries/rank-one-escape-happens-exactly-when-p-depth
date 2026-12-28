@@ -1,0 +1,113 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "The depth threshold for almost-sure rank-one escape in Schatten-p early flow of deep linear networks with rank-two targets and distinct positive singular values",
+  "description": "Train a product W_L...W_1 of L >= 2 real matrices toward M by layerwise steepest-descent flow on the square loss, with Schatten p-norm speed <= 1 per layer (1 < p < infinity) and hidden widths >= 2. Starts satisfy ||Wbar_l||_p <= 1. For rank-two M with singular values s_1 > s_2 > 0, every early-flow solution from almost every start satisfies P(W(t))/t^L -> u_1 v_1^T iff p <= L. For p > L and s_1 >= s_2 > 0, a positive-measure start set escapes in rank two (containing an open set when s_1 > s_2). For p <= L, s_1 > s_2 > 0 and almost every Wbar, full-flow solutions from eps Wbar track t^L u_1 v_1^T uniformly on [0, (s_1-s_2)^(1/L)] as eps -> 0. Rank-one escape for s_1 = s_2 > 0 (p < L) and nonzero M (1 < p <= 2, p < L) is proved. The 11 compared statements (six theorems, one repeated corollary, four supporting propositions) hold unconditionally. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "deep linear networks",
+    "Schatten norm",
+    "steepest descent",
+    "differential inclusions",
+    "implicit bias",
+    "cs.LG",
+    "math.OC",
+    "math.DS",
+    "MSC 2020: 68T07",
+    "MSC 2020: 15A18",
+    "MSC 2020: 34A60"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25714733",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/rank-one-escape-happens-exactly-when-p-depth",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://opt-ml.org/papers/2026/paper126.pdf",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25602336",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2603.02064",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2602.06385",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2603.00742",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2610.04249",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2610.16868",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2510.22980",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2106.15933",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1606.00668",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2606.13867",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2605.19781",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.5281/zenodo.24272919",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2140/pjm.1993.159.177",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

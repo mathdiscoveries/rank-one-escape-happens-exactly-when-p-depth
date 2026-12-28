@@ -1,0 +1,1781 @@
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_rank_one_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_equal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rank_two_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_any_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.small_starts_learn_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.loss_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.early_flow_is_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.solutions_exist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.solutions_not_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_npow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.haar_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.haar_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.lintegral_npow_fin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.lintegral_npow_layers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.lintegral_npow_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.npow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.npow_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.npow_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.npow_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsCompactSVD.alignMax_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsCompactSVD.rank_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsCompactSVD.sval_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.align_le_jmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.alignment_maximum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dnorm_div_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_critical_jmax' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_singular_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_le_deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_le_jmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_le_shallow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.jmax_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.jmax_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.maxCriticalSet_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.max_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.one_lt_div_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rank_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sum_le_rpow_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.frob_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ae_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.double_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.early_alignment_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_aligned_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_good_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_entryAffine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_frame_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.grad_ne_zero_of_frob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rate_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.mono_pot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Speed.net_le_growthBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.contDiff_growthBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_self_eq_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.grad_ne_zero_lay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.growthBound_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hasDerivAt_growthBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.le_dnorm_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_grad_lay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isSteepest_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.layerPairing_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.net_eq_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.net_eq_suf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.net_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pre_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pre_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pre_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.suf_castSucc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.suf_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.suf_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.suf_mul_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Coupled.colDefect_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Coupled.frob_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Coupled.frob_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Coupled.rowDefect_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Coupled.weight_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dec_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dec_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_add_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_add_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_dec_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_dec_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_neg_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_neg_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_self_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_self_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_smul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_smul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_sub_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_sub_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_sub_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_zero_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_zero_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.overlap_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.overlap_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sum_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sum_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.wneg_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.wpos_add_wneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.wpos_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.critical_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.critical_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.critical_set_description' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.critical_set_description_at_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.critical_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.critical_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dec_one_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.diag_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.diag_mul_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.eq_smul_sfun_sdir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.eq_smul_sfun_sdir_dec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_next_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frame_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.mid_castSucc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.mid_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsAC.ae_differentiableAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsAC.continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsAC.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsAC.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsAC.on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsAC.sub_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsAC.sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsPath.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isPath_of_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.abs_entry_le_nF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.conj_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frame_mul_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.le_nF_diag_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_mul_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_sub_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.orth_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.refl_mul_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.refl_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.refl_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sfun_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sfun_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.small_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ContDiff.sd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.SD.apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.SD.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.SD.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.SD.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.SD.pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.SD.rpow_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.SD.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.contDiff_cutPow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.contDiff_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_grad_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.cutPow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.cutPow_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_sfun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sd_dir_of_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_eq_smul_sfun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.strict_dirL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dnorm_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dnorm_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dnorm_eq_schatten_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dnorm_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dnorm_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dnorm_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dnorm_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dnorm_top_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dnorm_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.eq_sdir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_norming' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_le_dnorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_le_dnorm_and' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_le_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_le_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_le_dnorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.approaches_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.level_top_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.levels_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.orth_mul_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.topProducts_rotated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.topProducts_simple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.top_pair_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.transpose_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.vec_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Approaches.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.align_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.approaches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.direction_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.exists_align_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.frob_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.ratio_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Speed.prod_le_growthBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.align_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.align_le_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.approaches_of_seq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuousAt_align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_dnorm_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_f' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_schatten_lay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.criticalSet_align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.criticalSet_schatten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.critical_of_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.early_alignment_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_net_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isCompactSVD_svd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isCompact_criticalSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isCompact_of_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.mem_criticalSet_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.prod_schatten_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.svdK_pos_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.top_div_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.amgm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.early_negative_alignment_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pot_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rate_zero_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.res_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.curve_zero_of_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.early_grad_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.early_velocity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.intervalIntegrable_of_npow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.lintegral_half_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ofReal_rpow_le_npow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.unique_of_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.diagL_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.eigen_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hasDerivAt_normalised' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ipL_diagL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.line_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.line_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.col_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.eigen_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_top_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_vecMulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.grad_chainW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pre_chainW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_rank_one'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.singular_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.suf_chainW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.vecMulVec_eq_dec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Energy.gflow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.ae_hasDerivAt_pot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.hasUnitSpeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.pot_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsPath.ae_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Speed.continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Speed.continuousOn_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Speed.hasUnitSpeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Speed.intervalIntegrable_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Speed.isPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Speed.lipschitzOnWith' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Speed.norm_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.abs_entry_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ae_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.deriv_le_of_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.earlyFlow_iff_gflow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.flow_iff_gflow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.layBound_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.norm_le_of_schatten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rate_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.speed_of_hasUnitSpeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.antitone_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.compactSVD_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dec_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.eq_dec_of_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frame_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frame_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frame_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.level_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.level_net_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.net_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pair_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.positive_starts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rank_rankTwoLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rank_two_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.tendsToSet_of_approaches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.tendsto_of_approaches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_pair_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_second_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.gflow_grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.gflow_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.grad_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hasDerivAt_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.steepest_of_grad_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.velocity_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dec_mul_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dec_mul_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frame_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_dec_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_net_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.grad_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.lay_diagLayers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.net_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ppre_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ppre_mul_psuf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ppre_mul_psuf_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ppre_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ppre_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pre_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pre_diag_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.psuf_castSucc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.psuf_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.suf_diag_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sum_sval_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.abs_frob_pair_le_schatten_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.full_flow_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.full_flow_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.net_lip_on_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_le_schatten_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.small_start_tracks_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_residual_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_good_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.measurable_sweepCurve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pullback_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.stp_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.stp_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sweepCurve_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sweepCurve_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sweep_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.abs_trace_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.gradProd_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.gradProd_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.gradient_inequality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sq_norm_mulVec_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_gradProd_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_mul_zero_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_orth_zero_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_transpose_zero_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ac_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ac_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ac_gronwall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ac_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ac_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ae_Ioo_of_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.det_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.det_gram_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.horn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sq_norm_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_mul_orth_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.contDiff_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.contDiff_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.contDiff_suf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.layF_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_lay_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuousAt_lowS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ipL_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.level_coercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.level_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.level_dnorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.level_eigen_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.level_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.level_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.level_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.lowS_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pair_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sigma_of_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.NearSpeed.norm_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.energy_of_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_limit_gflow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rankCond_two_of_ne_svals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rank_topPair_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.abs_det_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_minor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.det_compress_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.det_grad_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.det_rank_one_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.grad_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.lay_setEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.minor_entryAffine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.minor_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.minor_le_sval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pre_setEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.setEntry_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.suf_setEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_orth_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.svdK_eq_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.svdK_grad_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.svdK_grad_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.actL_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.act_act_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.act_diagLayers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dirL_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dotProduct_self_eq_zero'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.eigen_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_orbit_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_orbit_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.grad_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hh_fix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hh_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hh_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hh_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hh_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hh_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.lay_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pre_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.suf_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.core_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dec_mul_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.defect_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dval_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dval_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dval_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dval_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dval_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.gain_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_orth_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.near_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.outer_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.outer_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pair_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.perp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.perp_resid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.proj_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ratio_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ratio_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.resid_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_dval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.small_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.small_coordinates'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_zero_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.top_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.top_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.top_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuous.frob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsAC.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsAC.const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsAC.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_dnorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_dpot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_frob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_grad_res' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_lay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_net' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_pot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_pot_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_pre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_rate_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_res' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_schatten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_suf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_sum_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_sval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dpot_le_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dpre_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.forall_isSteepest_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_dpre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_sum_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hasDerivAt_frob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hasDerivAt_pot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hasDerivAt_pre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isAC_frob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isAC_pot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isAC_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isSteepest_iff_dnorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.suf_mul_dpre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bigPart_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bigPart_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.conj_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.conj_refl_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.cut_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.half_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.half_defect_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.power_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.power_offdiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sfun_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.smallPart_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.smallPart_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.smallPart_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.smallPart_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.small_components' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.horn_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_net_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sum_prod_rpow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sum_rpow_le_of_prod_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.toReal_div_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.cminor_entryAffine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_cminor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.good_nonvanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.regular_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.regular_ae_shallow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_shallow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.unique_shallow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.TrappedFrom.drift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.form_static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.form_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.no_trapped_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.uniform_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.uniform_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuousOn_comb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_repelling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.grad_res_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.grad_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.net_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pot_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pre_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rate_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.res_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.suf_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Coupled.dec_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Coupled.left_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Coupled.right_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Coupled.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Coupled.sum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dec_mul_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dec_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_gram_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_svd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.le_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sum_castLE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sum_sval_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.earlyFlow_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.earlyFlow_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.early_flow_is_limit_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.flow_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.flow_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.frob_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.frob_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.isPath_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.isPath_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.isSteepest_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.isSteepest_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.layerPairing_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.layerPairing_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.layers_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.layers_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.loss_derivative_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.loss_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.loss_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.net_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.net_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.rankTwoLimit_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.rankTwoLimit_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.rank_one_escape_any_rank_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.rank_one_escape_equal_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.rank_one_escape_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.rank_two_escape_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.rotatedPairs_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.rotatedPairs_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.schatten_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.schatten_top_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.schatten_two_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.sharp_rank_one_threshold_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.sharp_threshold_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.small_starts_learn_top_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.solutions_exist_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.solutions_not_unique_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.sval_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.sval_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.tendsToSet_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.tendsToSet_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.topPair_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.topPair_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.topSingularProducts_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.topSingularProducts_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.unitStart_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.unitStart_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.velocity_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.velocity_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ae_pos_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.earlyFlow_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.earlyFlow_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.eq_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.flow_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.flow_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isPath_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.layerPairing_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.layerPairing_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.net_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.net_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pair_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pair_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pair_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pos_of_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.residual_mul_deriv_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.scalar_isSteepest_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.smul_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.speed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.steepest_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.steepest_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.unitTarget_sub_net' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.velocity_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.diagTarget_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.diagTarget_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.loss_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.residual_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.unitTarget_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.conj_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dnorm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.eq_zero_of_sval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_svd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.holder_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.holder_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.one_lt_toReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.schatten_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sfun_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sum_rpow_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sum_sval_svd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_le_schatten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_zero_dec_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_zero_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.svdK_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.svdK_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.svdK_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.svdK_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.svdU_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.svdV_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.svd_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_gflow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_gflow_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.integral_stepCurve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.measurable_stepCurve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.orbit_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.orbit_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pot_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.scheme_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.stepCurve_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.stepCurve_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.abs_dnorm_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dnorm_le_nF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frame_conj_dec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_le_nF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_le_schatten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_le_dnorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.power_sens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.power_sens_gen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rpow_diff_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rpow_le_lin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rpow_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rpow_lip_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_sens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_le_nF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ae_not_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isClosed_shadow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isCompact_levelSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.shadow_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.hasDerivWithinAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsAC.hasDerivWithinAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuousAt_dirL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dirL_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.contDiff_mul_entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.contDiff_smap_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_odd_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_strict_of_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_strict_smap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_le_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.norm_le_nF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sfun_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sfun_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sfun_odd_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sfun_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sfun_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sfun_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Speed.schatten_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.coe_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_flows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rescaled_flow_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.speed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.steepest_direction_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.toReal_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.two_L_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuousOn_sdir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.grad_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.grad_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isClosed_steepest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.isCompact_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.measurable_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.measurable_sdir' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.measurePreserving_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.measurePreserving_shear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.measurePreserving_sweepTo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sweepDir_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sweepTo_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sweep_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sweep_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.contDiff_align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.contDiff_gradL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.contDiff_hessL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dirL_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.entryL_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.eventually_grad_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hasFDerivAt_align' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hasFDerivAt_dnorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hasFDerivAt_gradL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hessL_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hess_dir_coercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hess_dir_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ipL_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ipL_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ipL_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.lay_gradL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.line_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.matL_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.norm_sq_le_ipL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ang_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ang_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bh_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bh_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bw1_bh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bw1_bh_bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bw1_bh_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bw1_bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bw1_uh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_abs_le_nF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.fw1_bh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.fw1_bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.fw1_uh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.fw1_uh_bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.fw1_uh_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.gain_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.gain_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.grad_bh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.grad_uh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.lead_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.lead_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.lo_one_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.phi_bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.psi_bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.resid_bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_bh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_uh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sum_part_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_one_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.th_bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.trap_bw1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.trap_bw2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.trap_bw_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.trap_dfc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.trap_fw1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.trap_fw2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.trap_fw_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.trap_gn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.trap_lay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.trap_th' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.uh_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.uh_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dsize_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hasDerivAt_frob_net' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hasDerivAt_kfun' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.kfun_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.kfun_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.layer_corner_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.layer_kfun_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.rpow_inv_le_young' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.scalar_kfun_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sum_ratio_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.svdK_grad_le_svdK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.tendsto_dnorm_s2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.tendsto_dval_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.tendsto_e2_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.tendsto_frob_s2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.tendsto_kfun_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.tendsto_ratio_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.tendsto_sval_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.trapped_of_approaches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.young_pq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.corner_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dec_quad_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.e2T_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.e2T_dec_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.e2T_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.e2_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.e2_dec_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.e2_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.e2_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.e2_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_dec_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_dec_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.hasDerivAt_e2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.layer_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Bo.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Bo.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Bo.frob_bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Bo.frob_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Bo.mul_bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Bo.mul_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Bo.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Bo.smul_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Bo.smul_wt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Bo.smul_wt_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Bo.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Bo.transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Lo.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Lo.bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Lo.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Lo.frob_bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Lo.mul_bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Lo.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Lo.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Lo.smul_wt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Lo.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.Lo.transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.MD.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.MD.frob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.MD.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.MD.nF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.MD.nrm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.MD.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.MD.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.MD.transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.abs_nF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bo_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bo_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bo_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.eventually_nhds_of_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.lo_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.md_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.mul_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_smul_fun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.near_one_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.near_one_isBigO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.near_one_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.trap_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.md_lay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.IsAC.hasDerivAt_of_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ang_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bh_castSucc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bh_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bw_last_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.decay_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dev_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.fw_zero_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.uh_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.uh_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ang_t_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dev_le_dsize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dev_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dsize_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dsize_shallow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dsize_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.one_le_dsize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.ratio_le_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.size_lo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_one_matrix_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_transpose_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.top2_grad_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.top2_lay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.top2_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.top2_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.top2_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.top2_pre_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.top2_suf_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.top2_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.PairTarget.grad_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.PairTarget.pair_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.abs_frob_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.approaches_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bw_castSucc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bw_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bw_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.col_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuousAt_nrm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuousAt_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuousAt_sval_grad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_bw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_fw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.continuous_nF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dnorm_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_bw_fw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.frob_self_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.fw_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.fw_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.fw_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.level_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.line_bw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.line_bw1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.line_fw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.line_fw1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.line_grad'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.line_lay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.line_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_nrm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_one_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nrm_of_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nrm_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.outer_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.outer_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.smul_nrm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sval_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.det_orth_abs_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_orth_col' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_orth_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.exists_sphere_net' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.flat_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.nF_nrm_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.one_sub_frob_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.pullback_measure_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.second_level_null' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.volume_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.volume_preimage_act' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.volume_trapSet_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.GFlow.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.early_unique_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.minor_le_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.weyl_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.bregman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.cYoung_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dirS_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.dirS_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.holder_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sdir_eq_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.sum_dirS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.tangent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchattenSteepestFlowDeepLinearNetworksEscapes.young_terms' depends on axioms: [propext, Classical.choice, Quot.sound]

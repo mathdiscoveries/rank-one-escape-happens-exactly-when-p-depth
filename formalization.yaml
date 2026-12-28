@@ -1,0 +1,401 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The depth threshold for almost-sure rank-one escape in Schatten-p early flow of deep linear networks with rank-two targets and distinct positive singular values"
+  description: "Train a product W_L...W_1 of L >= 2 real matrices toward M by layerwise steepest-descent flow on the square loss, with Schatten p-norm speed <= 1 per layer (1 < p < infinity) and hidden widths >= 2. Starts satisfy ||Wbar_l||_p <= 1. For rank-two M with singular values s_1 > s_2 > 0, every early-flow solution from almost every start satisfies P(W(t))/t^L -> u_1 v_1^T iff p <= L. For p > L and s_1 >= s_2 > 0, a positive-measure start set escapes in rank two (containing an open set when s_1 > s_2). For p <= L, s_1 > s_2 > 0 and almost every Wbar, full-flow solutions from eps Wbar track t^L u_1 v_1^T uniformly on [0, (s_1-s_2)^(1/L)] as eps -> 0. Rank-one escape for s_1 = s_2 > 0 (p < L) and nonzero M (1 < p <= 2, p < L) is proved. The 11 compared statements (six theorems, one repeated corollary, four supporting propositions) hold unconditionally. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/rank-one-escape-happens-exactly-when-p-depth"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["cs.LG", "math.OC", "math.DS"]
+  msc2020: ["68T07", "15A18", "34A60"]
+
+sources:
+  - title: "How Deep Linear Networks Leave Zero under Schatten-p Steepest Flow"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25714733"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25714733"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion paper. The 11 compared statements formalize its results. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/rank-one-escape-happens-exactly-when-p-depth."
+  - title: "Power Steepest Mirror Flow: Disentangling Mirror and Steepest Geometries in Deep Linear Networks"
+    authors:
+      - "Mohammad Moshtaghifar"
+      - "Connall Garrod"
+      - "Mark Schmidt"
+      - "Christos Thrampoulidis"
+    id: "https://opt-ml.org/papers/2026/paper126.pdf"
+    type: paper
+    location: "https://opt-ml.org/papers/2026/paper126.pdf"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "OPT 2026 workshop paper. For steepest flow with whitened inputs and spectrally aligned, balanced initialization (Proposition 1 and Section 5.2), it identifies the emergence threshold p = L. The theorems sharp_rank_one_threshold, sharp_threshold, rank_one_escape, and rank_two_escape extend this threshold to general unaligned, unbalanced starts."
+  - title: "Saddle-to-saddle training of deep linear networks can stop twice at the same rank"
+    authors:
+      - "Siddharth Agrawal"
+    id: "https://doi.org/10.5281/zenodo.25602336"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25602336"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "The theorem on the first jump at every depth proves almost-sure rank-one escape of unnormalised Euclidean gradient flow (p = 2) when the largest singular value is positive and simple. The present package studies layerwise Schatten-p normalized steepest flow for 1 < p < infinity. The argument in its Section 6 is a direct antecedent of the case p = 2 of rank_one_escape_any_rank, where L > 2. The proof here adapts it to a separate constraint for each layer: critical_diag takes the place of its description of the critical points, eigen_multi varies the singular weights, and eigen_single varies the outer singular vectors."
+  - title: "Never Saddle for Reparameterized Steepest Descent as Mirror Flow"
+    authors:
+      - "Tom Jacobs"
+      - "Chao Zhou"
+      - "Rebekka Burkholz"
+    id: "https://arxiv.org/abs/2603.02064"
+    type: paper
+    location: "https://arxiv.org/abs/2603.02064"
+    relationship: background
+    author_endorsement: n/a
+    note: "Lemma 4.13 treats steepest descent for deep diagonal reparameterizations in coordinatewise Lp norms."
+  - title: "Uniform Spectral Growth under Factor-wise Gradient Orthogonalization in Low-Rank Matrix Factorization"
+    authors:
+      - "Changmin Kang"
+      - "Jihun Yun"
+      - "Baekrok Shin"
+      - "Yeseul Cho"
+      - "Chulhee Yun"
+    id: "https://arxiv.org/abs/2602.06385"
+    type: paper
+    location: "https://arxiv.org/abs/2602.06385"
+    relationship: background
+    author_endorsement: n/a
+    note: "Theorem 4.1 treats two factors under smoothed spectral-norm steepest descent."
+  - title: "To Use or not to Use Muon: How Simplicity Bias in Optimizers Matters"
+    authors:
+      - "Sara Dragutinović"
+      - "Yedi Zhang"
+      - "Rajesh Ranganath"
+    id: "https://arxiv.org/abs/2603.00742"
+    type: paper
+    location: "https://arxiv.org/abs/2603.00742"
+    relationship: background
+    author_endorsement: n/a
+    note: "Compares Euclidean gradient flow and spectral gradient flow for two-layer linear networks."
+  - title: "Optimizer Geometry Sets the Pace: Spectral Learning Dynamics in Matrix Factorization"
+    authors:
+      - "Mahalakshmi Sabanayagam"
+      - "Simon Lucey"
+    id: "https://arxiv.org/abs/2610.04249"
+    type: paper
+    location: "https://arxiv.org/abs/2610.04249"
+    relationship: background
+    author_endorsement: n/a
+    note: "Derives mode dynamics under balance and alignment assumptions for several matrix-factorization optimizers."
+  - title: "From Parallel to Sequential: Small-Batch Noise Restores Simplicity Bias of Muon"
+    authors:
+      - "Tom Jacobs"
+      - "Rebekka Burkholz"
+    id: "https://arxiv.org/abs/2610.16868"
+    type: paper
+    location: "https://arxiv.org/abs/2610.16868"
+    relationship: background
+    author_endorsement: n/a
+    note: "Analyses full-batch and noisy spectral descent under alignment and balance assumptions."
+  - title: "How Muon's Spectral Design Benefits Generalization: A Study on Imbalanced Data"
+    authors:
+      - "Bhavya Vasudeva"
+      - "Puneesh Deora"
+      - "Yize Zhao"
+      - "Vatsal Sharan"
+      - "Christos Thrampoulidis"
+    id: "https://arxiv.org/abs/2510.22980"
+    type: paper
+    location: "https://arxiv.org/abs/2510.22980"
+    relationship: background
+    author_endorsement: n/a
+    note: "Proposition 4 studies deep L-layer spectral gradient descent from aligned starts."
+  - title: "Saddle-to-Saddle Dynamics in Deep Linear Networks: Small Initialization Training, Symmetry, and Sparsity"
+    authors:
+      - "Arthur Jacot"
+      - "François Ged"
+      - "Berfin Şimşek"
+      - "Clément Hongler"
+      - "Franck Gabriel"
+    id: "https://arxiv.org/abs/2106.15933"
+    type: paper
+    location: "https://arxiv.org/abs/2106.15933"
+    relationship: background
+    author_endorsement: n/a
+    note: "Theorem 2: for equal hidden widths, small Gaussian weights and a differentiable convex cost that zero does not minimise, with a simple largest singular value of its gradient at zero, Euclidean gradient flow seen from an escape time converges to a rotated path of width one, with probability one for L <= 3 and at least 1/2 for L > 3."
+  - title: "Avoiding degenerate saddles of the homogeneous cost of deep linear networks"
+    authors:
+      - "Yitzchak Shmalo"
+    id: "https://doi.org/10.5281/zenodo.24272919"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.24272919"
+    relationship: background
+    author_endorsement: n/a
+    note: "Studies the gradient flow of the homogeneous cost that approximates the loss near zero, for p = 2 and without normalization. For a gradient at zero of full rank it excludes convergence to a saddle from almost every start at depth three (Remark 3.3) and, with equal hidden widths, at depth four (Theorem 5.1). Remark 3.3 shows that a lemma in the proof of Jacot et al. for depth three holds only for equal input and output dimensions, and Theorem 5.1 raises their probability bound to one at depth four. The present package studies another flow, the layerwise Schatten-p normalized steepest flow, and does not use these results."
+  - title: "Sharp worst-case Kurdyka-Łojasiewicz exponents for deep matrix factorization"
+    authors:
+      - "Ali Elhishi"
+      - "Christophe Roux"
+      - "Alexandre d'Aspremont"
+    id: "https://arxiv.org/abs/2612.01289"
+    type: paper
+    location: "https://arxiv.org/abs/2612.01289"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Lemma 2.3 gives a formula for the product of the gradients of all factors of the squared loss. The proof of positive alignment in the companion paper uses the same identity, up to transposition, with the target in the place of the residual. At this step sources/proof.md uses the Łojasiewicz gradient inequality instead. The library theorem gradProd_eq proves the transposed identity for every matrix R of the size of the target, and more generally for the product of the first k transposed gradients, 1 <= k <= L. The theorem gradient_inequality uses it for all L layers with R = M, on the way to early_alignment_positive. The Lean proof does not import or assume the cited work."
+  - title: "Muon learns balanced solutions in matrix factorization without slow saddle-to-saddle dynamics"
+    authors:
+      - "Mark Rhee"
+      - "Jamie Simon"
+      - "Dhruva Karkada"
+    id: "https://arxiv.org/abs/2606.30509"
+    type: paper
+    location: "https://arxiv.org/abs/2606.30509"
+    relationship: background
+    author_endorsement: n/a
+    note: "Quantitative calculations and empirical study of Muon in matrix factorization."
+  - title: "The Spectral Dynamics and Noise Geometry of Muon"
+    authors:
+      - "Pierfrancesco Beneventano"
+      - "Mahmoud Abdelmoneum"
+      - "Tomaso Poggio"
+    id: "https://arxiv.org/abs/2606.08388"
+    type: paper
+    location: "https://arxiv.org/abs/2606.08388"
+    relationship: background
+    author_endorsement: n/a
+    note: "Theorem 1 derives singular-value dynamics for a projected self-polar flow on the exact-fit set in underdetermined linear regression. It uses the polar factor of the weights."
+  - title: "Finite Spectral Depth Controls Gaussian Entrance Rank and Avoidance of the First Gradient-Flow Saddle"
+    authors:
+      - "Yanlin Long"
+    id: "https://arxiv.org/abs/2611.05022"
+    type: paper
+    location: "https://arxiv.org/abs/2611.05022"
+    relationship: background
+    author_endorsement: n/a
+    note: "Studies how finite Newton-Schulz depth affects entrance rank in one-factor matrix factorization. In row C9 of `sources/litsearch.md`, “Frobenius-normalised” refers to division by the Frobenius norm plus a positive constant times the initialization scale, as in equation (6)."
+  - title: "Preconditioning Benefits of Spectral Orthogonalization in Muon"
+    authors:
+      - "Jianhao Ma"
+      - "Yu Huang"
+      - "Yuejie Chi"
+      - "Yuxin Chen"
+    id: "https://arxiv.org/abs/2601.13474"
+    type: paper
+    location: "https://arxiv.org/abs/2601.13474"
+    relationship: background
+    author_endorsement: n/a
+    note: "Analyses simplified Muon dynamics in symmetric matrix factorization."
+  - title: "The Loss Does Not See the Basis, but Adam Does"
+    authors:
+      - "Devender Singh"
+    id: "https://arxiv.org/abs/2608.05136"
+    type: paper
+    location: "https://arxiv.org/abs/2608.05136"
+    relationship: background
+    author_endorsement: n/a
+    note: "Proposition A.8 compares aligned balanced two-factor schedules for gradient descent and polar descent."
+  - title: "Unified Scalable Equivalent Formulations for Schatten Quasi-Norms"
+    authors:
+      - "Fanhua Shang"
+      - "Yuanyuan Liu"
+      - "James Cheng"
+    id: "https://arxiv.org/abs/1606.00668"
+    type: paper
+    location: "https://arxiv.org/abs/1606.00668"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Theorem 5 writes the Schatten quasi-norm of a matrix, with exponent at most 1, as the minimum of the product of the Schatten quasi-norms of its factors over factorizations, where the reciprocals of the factor exponents add up to the reciprocal of this exponent. The library theorem schatten_net_le proves only the inequality in one direction, and only for a common factor exponent: for L > 0 and 0 < p <= infinity, ‖P(W)‖_{p/L} <= ∏_l ‖W_l‖_p, by way of Horn's inequality. Here p/L may exceed 1. The theorem does not say that the minimum is attained."
+  - title: "Muon^p: Muon with Fractional Spectral Powers"
+    authors:
+      - "Yihe Dong"
+      - "Will Sawin"
+    id: "https://arxiv.org/abs/2606.13867"
+    type: paper
+    location: "https://arxiv.org/abs/2606.13867"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "Theorem 2.1 gives a Schatten-p steepest direction for square matrices with p > 2. The library theorem steepest_direction_unique proves existence and uniqueness of the maximiser for every finite p > 1 and nonzero matrix of any size."
+  - title: "From SGD to Muon: Adaptive Optimization via Schatten-p Norms"
+    authors:
+      - "Thomas Massena"
+      - "Corentin Friedrich"
+      - "Mathieu Serrurier"
+    id: "https://arxiv.org/abs/2605.19781"
+    type: paper
+    location: "https://arxiv.org/abs/2605.19781"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "Proposition 1 gives the Schatten-p steepest direction for finite p >= 2 and positive singular values. The library theorem steepest_direction_unique proves existence and uniqueness for every finite p > 1 and nonzero matrix."
+  - title: "Tensor norm and maximal singular vectors of non-negative tensors - a Perron-Frobenius theorem, a Collatz-Wielandt characterization and a generalized power method"
+    authors:
+      - "Antoine Gautier"
+      - "Matthias Hein"
+    id: "arXiv:1503.01273"
+    type: paper
+    location: "https://arxiv.org/abs/1503.01273"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Learning deep linear neural networks: Riemannian gradient flows and convergence to global minimizers"
+    authors:
+      - "Bubacarr Bah"
+      - "Holger Rauhut"
+      - "Ulrich Terstiege"
+      - "Michael Westdickenberg"
+    id: "arXiv:1910.05505"
+    type: paper
+    location: "https://arxiv.org/abs/1910.05505"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Early Directional Convergence in Deep Homogeneous Neural Networks for Small Initializations"
+    authors:
+      - "Akshay Kumar"
+      - "Jarvis Haupt"
+    id: "arXiv:2403.08121"
+    type: paper
+    location: "https://arxiv.org/abs/2403.08121"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Flavors of Margin: Implicit Bias of Steepest Descent in Homogeneous Neural Networks"
+    authors:
+      - "Nikolaos Tsilivis"
+      - "Eitan Gronich"
+      - "Julia Kempe"
+      - "Gal Vardi"
+    id: "arXiv:2410.22069"
+    type: paper
+    location: "https://arxiv.org/abs/2410.22069"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Implicit Bias of Spectral Descent and Muon on Multiclass Separable Data"
+    authors:
+      - "Chen Fan"
+      - "Mark Schmidt"
+      - "Christos Thrampoulidis"
+    id: "arXiv:2502.04664"
+    type: paper
+    location: "https://arxiv.org/abs/2502.04664"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Steepest descent in entrywise and Schatten norms for one linear layer."
+  - title: "The Implicit Bias of Steepest Descent with Mini-batch Stochastic Gradient"
+    authors:
+      - "Jichu Li"
+      - "Xuan Tang"
+      - "Difan Zou"
+    id: "arXiv:2602.11557"
+    type: paper
+    location: "https://arxiv.org/abs/2602.11557"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The same setting with small batches."
+  - title: "The Perron-Frobenius Theorem for Multi-homogeneous Maps"
+    authors:
+      - "Antoine Gautier"
+      - "Francesco Tudisco"
+      - "Matthias Hein"
+    id: "arXiv:1702.03230"
+    type: paper
+    location: "https://arxiv.org/abs/1702.03230"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "A contraction in a weighted Hilbert metric for singular vectors of nonnegative tensors with exponents above the order."
+  - title: "Volumes of tubular neighbourhoods of real algebraic varieties"
+    authors:
+      - "Richard Wongkew"
+    id: "doi:10.2140/pjm.1993.159.177"
+    type: paper
+    location: "https://doi.org/10.2140/pjm.1993.159.177"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "A volume bound for neighbourhoods of real algebraic sets. The written proof in sources/proof.md that almost every start has a unique solution with nonvanishing gradients uses such a bound to show that almost no start reaches an algebraic set of codimension at least two, and the companion paper takes it from this work. Lean proves the uniqueness and the nonvanishing gradients by another argument, with measure-preserving coordinate sweeps and the integrability of inverse powers of minors: regular_ae for L >= 2, finite p > 1 and all widths at least rank M >= 2, and regular_ae_shallow for L >= 2, 1 < p <= 2, rank M >= 2 and all widths at least 2."
+
+related_formalizations:
+  - id: "SchattenPDeepLinearCriticalExponents"
+    relationship: adapts
+    note: "Lean 4 package SchattenPDeepLinearCriticalExponents by the same maintainer. The foundational modules on singular values, Schatten norms, duality, flows, early-flow monotonicity, critical sets, and positive alignment are adapted from it. This package proves the sharp rank-one escape threshold at p = L and does not import the other package."
+  - id: "SteepestDescentDeepLinearNetworksAttainsSpeed"
+    relationship: independent
+    note: "Lean 4 package SteepestDescentDeepLinearNetworksAttainsSpeed by the same maintainer, classifying when layerwise Schatten steepest descent attains its speed limit across per-layer exponents. The present package does not import it."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "SchattenSteepestFlowDeepLinearNetworksEscapes"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "SchattenSteepestFlowDeepLinearNetworksEscapes/Verify.lean"
+  sanity_file: "SchattenSteepestFlowDeepLinearNetworksEscapes/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 11
+  exact_claims: 11
+  total_claims: 11
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+status:
+  scope: "All 11 statements listed in comparator.json (six theorems including the summary, one corollary that repeats its equivalence, and four supporting propositions) are proved unconditionally in SchattenSteepestFlowDeepLinearNetworksEscapes/Main.lean and exported by Solution.lean in Lean 4 (v4.35.0, Mathlib v4.35.0): sharp_rank_one_threshold, sharp_threshold, rank_one_escape, rank_one_escape_equal, rank_two_escape, rank_one_escape_any_rank, small_starts_learn_top, loss_derivative, early_flow_is_limit, solutions_exist, solutions_not_unique. The library and Solution.lean contain zero sorry and zero native_decide; Challenge.lean holds specification placeholders for the Palomar Comparator."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "The human maintainer (Tyler B. Hughes) selected the problem scope, operated the automated workflow, and curated the repository without writing or refereeing proofs. AI systems carried out the mathematical discovery, proof drafting, and Lean 4 formalization. Mechanical proof checking is done by the Lean 4 kernel (lake build, the axiom report SchattenSteepestFlowDeepLinearNetworksEscapes/Verify.lean, and the witness and definition tests in SchattenSteepestFlowDeepLinearNetworksEscapes/Sanity.lean)."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "ephemeral cloud build"
+      prompting_notes: "AI systems wrote the Lean 4 formalization across multiple sessions; the Lean 4 kernel checks every proof."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. The human maintainer directed problem selection, workflow operation, and release curation. AI systems carried out the mathematical discovery, written proof, and Lean 4 formalization. The Lean 4 kernel performs the mechanical proof checking. No human mathematician has yet refereed the proof. Specific AI model names and versions are not included in this archive."
+
+fidelity:
+  divergences: "Layers and singular values are indexed from 0 in Lean (layer l has size h(l+1) x h(l); sval M 0 is s_1). Curves are functions on R whose values at negative times play no part. Both Flow and EarlyFlow state the maximiser condition via layerPairing without naming the matrix G_l. The exponent p is a nonnegative real with 1 < p as an explicit hypothesis. Convergence of a supremum over t as eps -> 0 is written with epsilon-delta quantifiers, uniformly over all solutions from eps Wbar. Distance to a set tending to 0 is written directly via TendsToSet in Frobenius norm."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "SchattenSteepestFlowDeepLinearNetworksEscapes"
+  theorems:
+    - name: "sharp_rank_one_threshold"
+      informal: "For L >= 2, hidden widths h_1, ..., h_(L-1) >= 2, finite p > 1, and rank-two M = U diag(s_1, s_2) V^T with orthonormal columns U, V and s_1 > s_2 > 0: (1) for almost every start Wbar (||Wbar_l||_p <= 1), every early-flow solution from Wbar satisfies P(W(t))/t^L -> u_1 v_1^T if and only if p <= L; (2) if p > L, there is a nonempty open set O of starts from every point of which every early-flow solution satisfies P(W(t))/t^L -> rankTwoLimit L p s_1 s_2 U V, and this limit has rank 2; (3) if p <= L, then for almost every start Wbar and every eta > 0 there exists eps_0 > 0 such that for all eps in (0, eps_0) and every full-flow solution W from eps Wbar, ||P(W(t)) - t^L u_1 v_1^T||_F <= eta for all t in [0, (s_1 - s_2)^(1/L)]."
+    - name: "sharp_threshold"
+      informal: "For L >= 2, hidden widths >= 2, finite p > 1, and rank-two M = U diag(s_1, s_2) V^T with orthonormal columns U, V and s_1 > s_2 > 0, the property that for almost every start Wbar every early-flow solution from Wbar satisfies P(W(t))/t^L -> u_1 v_1^T holds if and only if p <= L."
+    - name: "rank_one_escape"
+      informal: "For L >= 2, hidden widths >= 2, 1 < p <= L, and rank-two M = U diag(s_1, s_2) V^T with orthonormal columns U, V and s_1 > s_2 > 0, for almost every start Wbar every early-flow solution from Wbar satisfies P(W(t))/t^L -> u_1 v_1^T as t -> infinity."
+    - name: "rank_one_escape_equal"
+      informal: "For L >= 2, hidden widths >= 2, 1 < p < L, and rank-two M = U diag(s, s) V^T with orthonormal columns U, V and s > 0, for almost every start Wbar every early-flow solution from Wbar satisfies dist_F(P(W(t))/t^L, {U x x^T V^T : |x| = 1}) -> 0 as t -> infinity."
+    - name: "rank_two_escape"
+      informal: "For L >= 2, hidden widths >= 2, L < p < infinity, and rank-two M = U diag(s_1, s_2) V^T with orthonormal columns U, V and s_1 >= s_2 > 0, the set of starts with <M, P(Wbar)> > s_1 has positive Lebesgue measure, from every such start every early-flow solution satisfies P(W(t))/t^L -> rankTwoLimit L p s_1 s_2 U V as t -> infinity, and this limit matrix has rank 2."
+    - name: "rank_one_escape_any_rank"
+      informal: "For L >= 2, hidden widths >= 2, 1 < p <= 2, p < L, and any nonzero real matrix M, for almost every start Wbar every early-flow solution from Wbar satisfies dist_F(P(W(t))/t^L, topSingularProducts M) -> 0 as t -> infinity; moreover, if s_1 = sval M 0 is simple (sval M 1 < sval M 0) with unit vectors u_1, v_1 satisfying M v_1 = s_1 u_1, then P(W(t))/t^L -> u_1 v_1^T."
+    - name: "small_starts_learn_top"
+      informal: "For L >= 2, hidden widths >= 2, 1 < p <= L, and rank-two M = U diag(s_1, s_2) V^T with orthonormal columns U, V and s_1 > s_2 > 0, for almost every start Wbar and every eta > 0 there exists eps_0 > 0 such that for all eps in (0, eps_0) and every full-flow solution W from eps Wbar, ||P(W(t)) - t^L u_1 v_1^T||_F <= eta for all t in [0, (s_1 - s_2)^(1/L)] and ||M - P(W((s_1 - s_2)^(1/L))) - s_2 U V^T||_F <= eta; furthermore, the singular values of s_2 U V^T are s_2 for indices 0 and 1 and 0 for all indices >= 2."
+    - name: "loss_derivative"
+      informal: "For any L, widths h, target M, weights W, layer l, and direction X, the derivative at t = 0 of t -> loss M (W with layer l replaced by W_l + t X) equals -layerPairing (M - net W) W l X."
+    - name: "early_flow_is_limit"
+      informal: "For L >= 2, arbitrary widths h, arbitrary target M, finite p > 1, arbitrary Wbar, positive sequence eps_n -> 0, and full-flow solutions W_n from eps_n Wbar, there is a strictly increasing subsequence phi and an early-flow solution Y from Wbar such that u -> eps_(phi n)^(-1) W_(phi n)(eps_(phi n) u) converges uniformly on [0, T] to Y for every T."
+    - name: "solutions_exist"
+      informal: "For L >= 2, arbitrary widths h, arbitrary target M, finite p > 1, and arbitrary initial weights W_0, there exist both a full-flow solution and an early-flow solution starting at W_0."
+    - name: "solutions_not_unique"
+      informal: "For L >= 2, hidden widths >= 2, finite p > 1, and any nonzero target M, both the full flow and the early flow have the constant zero solution starting at 0 as well as another solution starting at 0 that is nonzero at some time t >= 0."

@@ -1,0 +1,451 @@
+{
+  "schema_version": 2,
+  "discipline": "stat-ml",
+  "sources_sha256": "a8c2e5a1880f1d2c7063d29217b37dd06c7a5776fe06667d2e79652ba7289f02",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 969,
+    "specification_definitions": 18,
+    "compared_theorems": 11,
+    "supporting": 958,
+    "note": "Verify.lean has 969 distinct theorem queries, comprising 11 compared results and 958 other reports including 48 Sanity theorems. The 18 named specification definitions are checked through the packet and comparator. The comparator counts 25 definition entries with generated items. The broader trusted definition surface has 224 entries. Definition and helper dependencies need not have standalone #print axioms reports."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "For L >= 2, hidden widths h_1, ..., h_(L-1) >= 2, finite p > 1, and rank-two M = U diag(s_1, s_2) V^T with orthonormal columns U, V and s_1 > s_2 > 0: (1) for almost every start Wbar (||Wbar_l||_p <= 1), every early-flow solution from Wbar satisfies P(W(t))/t^L -> u_1 v_1^T if and only if p <= L; (2) if p > L, there is a nonempty open set O of starts from every point of which every early-flow solution satisfies P(W(t))/t^L -> rankTwoLimit L p s_1 s_2 U V, and this limit has rank 2; (3) if p <= L, then for almost every start Wbar and every eta > 0 there exists eps_0 > 0 such that for all eps in (0, eps_0) and every full-flow solution W from eps Wbar, ||P(W(t)) - t^L u_1 v_1^T||_F <= eta for all t in [0, (s_1 - s_2)^(1/L)].",
+      "lean_theorem": "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_rank_one_threshold",
+      "lean_statement_sha256": "ec47700fb09841c66b0ff0d904a2ba49b6888ab33a007ed32cfbf2f6eefc2db4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.sharp_rank_one_threshold_nonvacuous",
+      "justification": "With L ≥ 2, hidden widths ≥ 2, finite p > 1 and an orthonormal two-column SVD with s₁ > s₂ > 0, the first conjunct puts the equivalence outside the entire almost-everywhere, every-solution property for the early flow. Above L there is a nonempty ambient open subset of starts with a common rank-two limit. At or below L the full-flow error from εW̄ tends uniformly to zero through the gap root, for almost every start and all solutions."
+    },
+    {
+      "id": "C2",
+      "is_main": true,
+      "informal_statement": "The property \"for almost every start, every early-flow solution has `P(W(t))/t^L -> u_1 v_1^T`\" holds if and only if `p <= L`.",
+      "lean_theorem": "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_threshold",
+      "lean_statement_sha256": "24f6f3500a08f0ab12b851e544aaba6989379dd2bfdf40a98097982443a3480a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.sharp_threshold_nonvacuous",
+      "justification": "The strict-gap rank-two assumptions and standard widths and exponent are unchanged. The equivalence includes p = L. For p > L the proof intersects the positive-volume set from rank_two_escape with the proposed full-measure property and uses solutions_exist. Uniqueness of the product limit would identify a rank-two matrix with topPair, of rank at most one."
+    },
+    {
+      "id": "C3",
+      "is_main": true,
+      "informal_statement": "For almost every start `Wbar`, every early-flow solution `W` with `W(0) = Wbar` satisfies P(W(t))/t^L -> u_1 v_1^T as t -> infinity.",
+      "lean_theorem": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape",
+      "lean_statement_sha256": "1ccbe050dfdb3f949dfa984aa0e2d3ae47dcc7a91bec14b2991b2343c3bc7ed9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.rank_one_escape_nonvacuous",
+      "justification": "For 1 < p ≤ L and the stated strict-gap SVD and widths, the Lebesgue exception concerns the start. Every EarlyFlow curve from each remaining UnitStart has net(W(t))/t^L tending to the outer product of the first columns. No choice of solution or initial alignment enters the hypotheses."
+    },
+    {
+      "id": "C4",
+      "is_main": true,
+      "informal_statement": "For almost every start `Wbar`, every early-flow solution with `W(0) = Wbar` satisfies dist( P(W(t))/t^L , { U x x^T V^T : x in R^2, |x| = 1 } ) -> 0 as t -> infinity.",
+      "lean_theorem": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_equal",
+      "lean_statement_sha256": "b36af2293d54db13b37eaa6e74d0d230ea8793c9c91c8d965272a9483fb797db",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.rank_one_escape_equal_nonvacuous",
+      "justification": "With the same width assumptions, the two diagonal entries are the same s > 0 and 1 < p < L is strict. For almost every start and every early solution, TendsToSet requires eventual approximation at every positive tolerance in Schatten 2. Each approximant uses the same unit x on both sides of UxxᵀVᵀ, and x may vary with time."
+    },
+    {
+      "id": "C5",
+      "is_main": true,
+      "informal_statement": "The set of starts with `<M,P(Wbar)> > s_1` has positive Lebesgue measure, and for each of them every early-flow solution satisfies, as `t -> infinity`, P(W(t))/t^L -> (s_1^{p/(p-L)} + s_2^{p/(p-L)})^{-L/p} U diag(s_1^{L/(p-L)}, s_2^{L/(p-L)}) V^T .",
+      "lean_theorem": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_two_escape",
+      "lean_statement_sha256": "8b77816d0c08cd18bd0d093b4784fcde6c56739464854ac8cf7c806c6dd3800f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.rank_two_escape_nonvacuous",
+      "justification": "For L ≥ 2, hidden widths ≥ 2 and finite p > L, the SVD allows s₁ = s₂ > 0 as well as a gap. The exact intersection of UnitStart with the strict pairing superlevel set has positive volume. Every early solution from every point there converges after division by t^L to rankTwoLimit, with powers p/(p−L), L/(p−L) and scale exponent −L/p as quoted. The final conjunct proves rank two."
+    },
+    {
+      "id": "C6",
+      "is_main": true,
+      "informal_statement": "\"For almost every start `Wbar`, every early-flow solution with `W(0) = Wbar` satisfies dist( P(W(t))/t^L , { a b^T : |a| = |b| = 1, M b = s_1 a, M^T a = s_1 b } ) -> 0 as t -> infinity.\"\n\n- Also quoted from Theorem 4: \"In particular, if `s_1` is a simple singular value with unit singular vectors `u_1, v_1` (`M v_1 = s_1 u_1`), then `P(W(t))/t^L -> u_1 v_1^T`.\"",
+      "lean_theorem": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_any_rank",
+      "lean_statement_sha256": "f5f45f0188a27a30dc23be0a9c1105121ce9685eb151d64987e3717780cba9cd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.rank_one_escape_any_rank_nonvacuous",
+      "justification": "With L ≥ 2, hidden widths ≥ 2, M ≠ 0, 1 < p ≤ 2 and p < L, no bound relates target rank to hidden width. For almost every start every early solution approaches the set of unit outer products satisfying both singular equations. The second conjunct uses sval M 1 < sval M 0, including a padded zero in rank one. For any unit u,v with Mv = s₁u it gives convergence to uvᵀ for almost every start and all its early solutions."
+    },
+    {
+      "id": "C7",
+      "is_main": true,
+      "informal_statement": "\"For almost every start `Wbar` and every choice of solutions `W^eps`, sup { || P^eps(t) - t^L u_1 v_1^T ||_F : 0 <= t <= (s_1 - s_2)^{1/L} } -> 0 as eps -> 0.\"\n\n- Also quoted from Theorem 3: \"(At the final time the residual `M - P^eps` is therefore close to `s_2 U V^T`, whose two nonzero singular values are equal.)\"",
+      "lean_theorem": "SchattenSteepestFlowDeepLinearNetworksEscapes.small_starts_learn_top",
+      "lean_statement_sha256": "4b4cfa975f2173df4d0472e16a6a1870432cb4163838f7223668c7c65f6fc20e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.small_starts_learn_top_nonvacuous",
+      "justification": "Under the strict-gap rank-two and standard conditions with p ≤ L, one ε₀ per good start and tolerance works for every smaller positive ε, every full solution from εW̄ and every time in the closed interval. This gives the supremum limit for every selection. Conversely a failure would supply offending curves at distinct ε decreasing to zero, extendible to a selection by solutions_exist. The same bound controls the endpoint residual error relative to s₂UVᵀ. Its limiting matrix has singular values s₂ at indices 0 and 1 and zero thereafter."
+    },
+    {
+      "id": "C8",
+      "is_main": false,
+      "informal_statement": "For any L, widths h, target M, weights W, layer l, and direction X, the derivative at t = 0 of t -> loss M (W with layer l replaced by W_l + t X) equals -layerPairing (M - net W) W l X.",
+      "lean_theorem": "SchattenSteepestFlowDeepLinearNetworksEscapes.loss_derivative",
+      "lean_statement_sha256": "e2e7c8c426d2a8eec8852af500ed8f4f3f36d599890aeb7e74309c6cf76ea21d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.loss_derivative_nonvacuous",
+      "justification": "HasDerivAt differentiates the loss at τ = 0 after replacing layer l by W l + τX. The result is minus the pairing of the original residual with the product containing X at l. By layerPairing_eq this equals −⟨G_l,X⟩. The type covers arbitrary widths, target, weights, layer and direction. Maximization belongs to IsSteepest in Flow."
+    },
+    {
+      "id": "C9",
+      "is_main": false,
+      "informal_statement": "\"the limiting flow near zero\"\n\n- Conditions: `L>=2`, `1 < p < infinity`, `eps_n > 0`, `eps_n -> 0`, and solutions `W_n` of the full flow from `eps_n Wbar`. The widths, the weights `Wbar` and `M` are arbitrary.\n- Lean theorem: `early_flow_is_limit`.\n- The theorem says that a subsequence of the rescaled curves `x -> W_n(eps_n x)/eps_n` converges, uniformly on every interval `[0,T]`, to a solution of the early flow from `Wbar`.",
+      "lean_theorem": "SchattenSteepestFlowDeepLinearNetworksEscapes.early_flow_is_limit",
+      "lean_statement_sha256": "f8e4f6e8fbeff52abda31a9445679cb23ce33d08e21939643d6add6f5f4b2e82",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.early_flow_is_limit_nonvacuous",
+      "justification": "For L ≥ 2 and finite p > 1, any positive sequence tending to zero and any corresponding full solutions from εₙW̄ admit one strictly increasing subsequence. The rescalings Wₙ(εₙx)/εₙ converge uniformly on every [0,T] along it to one EarlyFlow solution from W̄. Widths, target and W̄ are unrestricted. This is precisely the subsequence assertion in C9."
+    },
+    {
+      "id": "C10",
+      "is_main": false,
+      "informal_statement": "\"Solutions exist for every start\"\n\n- Conditions: `L>=2` and `1 < p < infinity`. The widths and `M` are arbitrary.\n- Lean theorem: `solutions_exist`.\n- The theorem gives a solution on `[0,infinity)` of the full flow and one of the early flow from all weights, not only from starts.",
+      "lean_theorem": "SchattenSteepestFlowDeepLinearNetworksEscapes.solutions_exist",
+      "lean_statement_sha256": "d5a9cfe79434a9679801c078df3010570c8a3e0c2e8ce071878927098de15246",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.solutions_exist_nonvacuous",
+      "justification": "For L ≥ 2 and finite p > 1, exists_flows supplies two existential statements, one for Flow and one for EarlyFlow, each with the prescribed initial weights on the whole nonnegative time axis. All widths, targets and initial tuples are allowed, including every UnitStart."
+    },
+    {
+      "id": "C11",
+      "is_main": false,
+      "informal_statement": "\"and need not be unique.\"\n\n- Conditions: the standard conditions and `M != 0`.\n- Lean theorem: `solutions_not_unique`.\n- The start is the zero tuple. Both the full flow and the early flow have the solution that stays at zero and another one that leaves zero.",
+      "lean_theorem": "SchattenSteepestFlowDeepLinearNetworksEscapes.solutions_not_unique",
+      "lean_statement_sha256": "c33e050e472edb8376313bac67bdd68178ace646e3baa76b3ff651f07060f3a8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SchattenSteepestFlowDeepLinearNetworksEscapes.Sanity.solutions_not_unique_nonvacuous",
+      "justification": "For L ≥ 2, hidden widths ≥ 2, finite p > 1 and M ≠ 0, the zero tuple satisfies UnitStart. For each inclusion the constant zero curve is a solution and a second solution from zero has nonzero weights at some nonnegative time. The common initial value forces the distinguishing time to be positive."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.Flow",
+      "kind": "nat_truncating_sub",
+      "justification": "The residual M − net (W t) is a difference of real matrices, with signed entries."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.TendsToSet",
+      "kind": "nat_truncating_sub",
+      "justification": "The difference A t − B is taken in a real matrix space before applying Schatten 2."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.early_flow_is_limit",
+      "kind": "division_operator",
+      "justification": "The hypothesis ∀ n, 0 < ε n applies at every subsequence index φ n, so the reciprocal in the rescaling has a positive real denominator."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.loss",
+      "kind": "division_operator",
+      "justification": "The squared Schatten 2 value is divided by the real constant 2."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.loss",
+      "kind": "nat_truncating_sub",
+      "justification": "Both M and net W have real entries. Their difference retains negative entries."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.loss_derivative",
+      "kind": "nat_truncating_sub",
+      "justification": "The residual subtracts real matrices, and the minus sign on layerPairing is real negation."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit",
+      "kind": "division_operator",
+      "justification": "The real formula is total even for p = 0 or p = L. Both rank_two_escape and the rank-two implication in sharp_rank_one_threshold have p > L ≥ 2, so p and p − L are positive there."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction p − L uses real p and a real cast of L. The outer exponent is real negation of L/p."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape",
+      "kind": "division_operator",
+      "justification": "The inverse of the real t^L in the top-pair limit has positive input eventually at +∞. Its value at zero cannot affect that limit."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_any_rank",
+      "kind": "division_operator",
+      "justification": "Both the set approximation and the simple-value limit are at +∞. The common inverse of t^L is evaluated at positive t eventually."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_equal",
+      "kind": "division_operator",
+      "justification": "Approximation by rotated pairs is eventual at +∞, where t^L is strictly positive."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_two_escape",
+      "kind": "division_operator",
+      "justification": "Normalization of the product tending to rankTwoLimit uses the real reciprocal of t^L at eventually positive times."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.schatten",
+      "kind": "division_operator",
+      "justification": "The finite branch uses real 1/p.toReal, which is zero at p = 0 under Lean division. The claims use finite exponents above one, including the constant 2, so this convention does not alter them."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.schatten",
+      "kind": "junk_value_api",
+      "justification": "The test for ∞ returns sval A 0 directly. Conversion by ENNReal.toReal therefore gives the actual finite exponent in the power formula. The totalized zero-exponent case lies outside the claimed range."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_rank_one_threshold",
+      "kind": "division_operator",
+      "justification": "Both normalized early-flow limits use reciprocals of t^L eventually at t > 0. The full-flow cutoff uses the real reciprocal of L with L ≥ 2."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_rank_one_threshold",
+      "kind": "nat_truncating_sub",
+      "justification": "The gap s₁ − s₂ is real and positive by hypothesis. The tracking error is a difference of real matrices."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_threshold",
+      "kind": "division_operator",
+      "justification": "The iff concerns a limit at +∞, where t > 0 eventually. The value assigned to the inverse of t^L at zero has no effect."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.small_starts_learn_top",
+      "kind": "division_operator",
+      "justification": "Both the upper time bound and the residual evaluation use 1/(L : ℝ). The hypothesis 2 ≤ L rules out a zero denominator."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.small_starts_learn_top",
+      "kind": "nat_truncating_sub",
+      "justification": "The gap uses real subtraction with s₂ < s₁. The product and residual errors use real matrix subtraction throughout."
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.velocity",
+      "kind": "junk_value_api",
+      "justification": "Entrywise deriv gives zero where the derivative fails to exist. IsPath.ae_hasDerivAt and absolute continuity give the entry derivatives almost everywhere on nonnegative time. Finitely many entries share a full-measure set, and the flow predicates impose their conditions there."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.schatten",
+      "discipline": "stat-ml",
+      "canonical_reference": "Bhatia, Matrix Analysis, Springer, chapter IV on unitarily invariant norms. See the Setting, matrix norms, and the definition of schatten.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "At ∞ the value is sval A 0. For finite p the sum over the column indices of the p-th powers of the singular values is raised to the real power 1/p. The type permits p = 0, where 1/0 = 0 and the expression gives 1 even for an empty sum."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.sval",
+      "discipline": "stat-ml",
+      "canonical_reference": "Golub and Van Loan, Matrix Computations, Johns Hopkins University Press, chapter 2 on the singular value decomposition. See the Setting, singular values, and the definition of sval.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The singular value at natural index i comes from the Euclidean linear map of A. Indices start at zero, in decreasing order with multiplicity and zeros from the rank onward."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.Flow",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work in the Setting, Full flow and the solution convention, and in the definition of Flow.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "IsPath W is required. At Lebesgue-almost every t ≥ 0, every layer velocity satisfies IsSteepest with M − net (W t) at W t. There is no specified initial value or bound on p beyond its type."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.velocity",
+      "discipline": "stat-ml",
+      "canonical_reference": "Rudin, Principles of Mathematical Analysis, McGraw-Hill, chapter 5 on differentiation. See the Setting, layer derivatives, and the definition of velocity.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Each entry is the real derivative at t of that entry of W as a function on ℝ. Lean assigns zero to an entry where this derivative does not exist. No regularity of W is assumed."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.Layers",
+      "discipline": "stat-ml",
+      "canonical_reference": "Bah, Rauhut, Terstiege, Westdickenberg, Learning deep linear neural networks: Riemannian gradient flows and convergence to global minimizers, arXiv:1910.05505, introduction, layer dimensions and weights. See the Setting, tuple of real matrices, and the abbreviation Layers.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A tuple assigns a real entry to each layer, row and column. Layer l has h(l+1) rows and h(l) columns. The natural widths may be zero and the entries are unrestricted."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.net",
+      "discipline": "stat-ml",
+      "canonical_reference": "Bah, Rauhut, Terstiege, Westdickenberg, Learning deep linear neural networks: Riemannian gradient flows and convergence to global minimizers, arXiv:1910.05505, introduction, end-to-end matrix. See the Setting, product P(W), and the definition of net.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Finite induction starts at the identity on the input space and multiplies each successive matrix on the left. With zero layers the result is the identity."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.IsSteepest",
+      "discipline": "stat-ml",
+      "canonical_reference": "Boyd and Vandenberghe, Convex Optimization, Cambridge University Press, §9.4 on normalized steepest descent. See the Setting, maximizers in the two inclusions, and the definition of IsSteepest.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "X must have Schatten value at most one and its layerPairing must be at least that of every feasible Y for the same p, R, W and l. All ties qualify, including every feasible X when the pairing vanishes identically."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.layerPairing",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work in the Setting, layer gradients and the one-layer derivative identity, and in the definition of layerPairing.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The tuple update replaces layer l of W by X and leaves every other layer intact. The result pairs R with the product of this updated tuple using frob."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.frob",
+      "discipline": "stat-ml",
+      "canonical_reference": "Boyd and Vandenberghe, Convex Optimization, Cambridge University Press, appendix A on inner products. See the Setting, matrix pairing, and the definition of frob.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For two real matrices A and B of the same rectangular shape the scalar is the trace of AᵀB, the sum of products of corresponding entries."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.IsPath",
+      "discipline": "stat-ml",
+      "canonical_reference": "Rudin, Real and Complex Analysis, McGraw-Hill, chapter 7 on differentiation and absolute continuity. See the Setting, solution convention, and the definition of IsPath.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The real-time tuple map W must be absolutely continuous on [0,T] for each real T ≥ 0. This predicate leaves negative times unrestricted."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work in Theorem 2, the displayed limiting product, and in the definition of rankTwoLimit.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The matrix is U diag(s₁^(L/(p−L)), s₂^(L/(p−L))) Vᵀ scaled by (s₁^(p/(p−L)) + s₂^(p/(p−L)))^(−L/p). No inequalities on the parameters or orthogonality of the columns are assumed. Real division by zero gives zero, including at p = L in the inner exponents."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.topPair",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work in the Setting, first columns in the compact decomposition, and Theorem 1(a). For singular vector outer products see Golub and Van Loan, Matrix Computations, Johns Hopkins University Press, chapter 2.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The outer product uses column zero of U on the left and column zero of V on the right. The two-column inputs need not have orthonormal columns."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work in the Setting, Early flow and the solution convention, and in the definition of EarlyFlow.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Along a path satisfying IsPath, almost every nonnegative time must satisfy IsSteepest for all layer velocities at W t with the fixed matrix M. The predicate imposes no initial condition or additional hypothesis on M or p."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work in the Setting, definition of a start, and in the definition of UnitStart.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For every layer l the Schatten value at p of the matrix given by Wbar l must be at most one. The bound includes equality and applies separately to each layer."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.rotatedPairs",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work in Theorem 1(b), the set in the distance limit, and in the definition of rotatedPairs.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Membership requires a single real two-vector x with xᵀx = 1 giving the matrix UxxᵀVᵀ. The two-column matrices U and V carry no orthogonality hypothesis."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.TendsToSet",
+      "discipline": "stat-ml",
+      "canonical_reference": "Boyd and Vandenberghe, Convex Optimization, Cambridge University Press, §8.1 on distance to a set. See the distance limits in Theorems 1(b) and 4 and the definition of TendsToSet.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "For each η > 0 and all sufficiently large real t, there must be some B in S with Schatten 2 value of A(t) − B strictly below η. B may vary with t and η. This condition fails for empty S."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.topSingularProducts",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work in Theorem 4, the set in the distance limit. For singular pairs see Golub and Van Loan, Matrix Computations, Johns Hopkins University Press, chapter 2.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Members are abᵀ with a and b both unit vectors satisfying Mb = (sval M 0)a and Mᵀa = (sval M 0)b. There is no nonzero or simplicity assumption on M."
+    },
+    {
+      "decl": "SchattenSteepestFlowDeepLinearNetworksEscapes.loss",
+      "discipline": "stat-ml",
+      "canonical_reference": "Bah, Rauhut, Terstiege, Westdickenberg, Learning deep linear neural networks: Riemannian gradient flows and convergence to global minimizers, arXiv:1910.05505, introduction, squared loss specialized to identity inputs. See the Setting, one-layer loss derivative, and the definition of loss.",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The scalar is half the square of the Schatten 2 value of M − net W. The target and weights have no hypotheses beyond their shapes."
+    }
+  ],
+  "shipped_source_files": 70
+}

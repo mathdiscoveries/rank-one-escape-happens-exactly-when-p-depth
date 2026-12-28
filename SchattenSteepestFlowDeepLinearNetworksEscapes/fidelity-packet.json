@@ -1,0 +1,350 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow",
+      "type": "{L : ℕ} →\n  {h : Fin (L + 1) → ℕ} →\n    ENNReal →\n      Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ → (ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) → Prop",
+      "value": "fun {L : ℕ} {h : Fin (L + 1) → ℕ} (p : ENNReal) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ)\n    (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) =>\n  SchattenSteepestFlowDeepLinearNetworksEscapes.IsPath W ∧\n    ∀ᵐ (t : ℝ) ∂MeasureTheory.volume.restrict (Set.Ici 0),\n      ∀ (l : Fin L),\n        SchattenSteepestFlowDeepLinearNetworksEscapes.IsSteepest p M (W t) l\n          (SchattenSteepestFlowDeepLinearNetworksEscapes.velocity W t l)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.Flow.eq_1",
+          "statement": "∀ {L : ℕ} {h : Fin (L + 1) → ℕ} (p : ENNReal) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.Flow p M W = (SchattenSteepestFlowDeepLinearNetworksEscapes.IsPath W ∧ ∀ᵐ (t : ℝ) ∂MeasureTheory.volume.restrict (Set.Ici 0), ∀ (l : Fin L), SchattenSteepestFlowDeepLinearNetworksEscapes.IsSteepest p (M - SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) (W t) l (SchattenSteepestFlowDeepLinearNetworksEscapes.velocity W t l))"
+        }
+      ],
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.Flow",
+      "type": "{L : ℕ} →\n  {h : Fin (L + 1) → ℕ} →\n    ENNReal →\n      Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ → (ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) → Prop",
+      "value": "fun {L : ℕ} {h : Fin (L + 1) → ℕ} (p : ENNReal) (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ)\n    (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) =>\n  SchattenSteepestFlowDeepLinearNetworksEscapes.IsPath W ∧\n    ∀ᵐ (t : ℝ) ∂MeasureTheory.volume.restrict (Set.Ici 0),\n      ∀ (l : Fin L),\n        SchattenSteepestFlowDeepLinearNetworksEscapes.IsSteepest p\n          (M - SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) (W t) l\n          (SchattenSteepestFlowDeepLinearNetworksEscapes.velocity W t l)"
+    },
+    {
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.IsPath",
+      "type": "{L : ℕ} → {h : Fin (L + 1) → ℕ} → (ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) → Prop",
+      "value": "fun {L : ℕ} {h : Fin (L + 1) → ℕ} (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) =>\n  ∀ (T : ℝ), 0 ≤ T → AbsolutelyContinuousOnInterval W 0 T"
+    },
+    {
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.IsSteepest",
+      "type": "{L : ℕ} →\n  {h : Fin (L + 1) → ℕ} →\n    ENNReal →\n      Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ →\n        SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h →\n          (l : Fin L) → (Fin (h l.succ) → Fin (h l.castSucc) → ℝ) → Prop",
+      "value": "fun {L : ℕ} {h : Fin (L + 1) → ℕ} (p : ENNReal) (R : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ)\n    (W : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) (l : Fin L)\n    (X : Fin (h l.succ) → Fin (h l.castSucc) → ℝ) =>\n  SchattenSteepestFlowDeepLinearNetworksEscapes.schatten p (Matrix.of X) ≤ 1 ∧\n    ∀ (Y : Fin (h l.succ) → Fin (h l.castSucc) → ℝ),\n      SchattenSteepestFlowDeepLinearNetworksEscapes.schatten p (Matrix.of Y) ≤ 1 →\n        SchattenSteepestFlowDeepLinearNetworksEscapes.layerPairing R W l Y ≤\n          SchattenSteepestFlowDeepLinearNetworksEscapes.layerPairing R W l X",
+      "value_typed": "fun {L : ℕ} {h : Fin (L + 1) → ℕ} (p : ENNReal) (R : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ)\n    (W : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) (l : Fin L)\n    (X : Fin (h l.succ) → Fin (h l.castSucc) → ℝ) =>\n  SchattenSteepestFlowDeepLinearNetworksEscapes.schatten p\n        ((Matrix.of : (Fin (h l.succ) → Fin (h l.castSucc) → ℝ) → Matrix (Fin (h l.succ)) (Fin (h l.castSucc)) ℝ) X) ≤\n      1 ∧\n    ∀ (Y : Fin (h l.succ) → Fin (h l.castSucc) → ℝ),\n      SchattenSteepestFlowDeepLinearNetworksEscapes.schatten p\n            ((Matrix.of : (Fin (h l.succ) → Fin (h l.castSucc) → ℝ) → Matrix (Fin (h l.succ)) (Fin (h l.castSucc)) ℝ)\n              Y) ≤\n          1 →\n        SchattenSteepestFlowDeepLinearNetworksEscapes.layerPairing R W l Y ≤\n          SchattenSteepestFlowDeepLinearNetworksEscapes.layerPairing R W l X"
+    },
+    {
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.Layers",
+      "type": "{L : ℕ} → (Fin (L + 1) → ℕ) → Type",
+      "value": "fun {L : ℕ} (h : Fin (L + 1) → ℕ) => (l : Fin L) → Fin (h l.succ) → Fin (h l.castSucc) → ℝ"
+    },
+    {
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.TendsToSet",
+      "type": "{m n : ℕ} → (ℝ → Matrix (Fin m) (Fin n) ℝ) → Set (Matrix (Fin m) (Fin n) ℝ) → Prop",
+      "value": "fun {m n : ℕ} (A : ℝ → Matrix (Fin m) (Fin n) ℝ) (S : Set (Matrix (Fin m) (Fin n) ℝ)) =>\n  ∀ η > 0, ∀ᶠ (t : ℝ) in Filter.atTop, ∃ B ∈ S, SchattenSteepestFlowDeepLinearNetworksEscapes.schatten 2 (A t - B) < η"
+    },
+    {
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart",
+      "type": "{L : ℕ} → {h : Fin (L + 1) → ℕ} → ENNReal → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h → Prop",
+      "value": "fun {L : ℕ} {h : Fin (L + 1) → ℕ} (p : ENNReal) (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) =>\n  ∀ (l : Fin L), SchattenSteepestFlowDeepLinearNetworksEscapes.schatten p (Matrix.of (Wbar l)) ≤ 1",
+      "value_typed": "fun {L : ℕ} {h : Fin (L + 1) → ℕ} (p : ENNReal) (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) =>\n  ∀ (l : Fin L),\n    SchattenSteepestFlowDeepLinearNetworksEscapes.schatten p\n        ((Matrix.of : (Fin (h l.succ) → Fin (h l.castSucc) → ℝ) → Matrix (Fin (h l.succ)) (Fin (h l.castSucc)) ℝ)\n          (Wbar l)) ≤\n      1"
+    },
+    {
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.frob",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → Matrix (Fin m) (Fin n) ℝ → ℝ",
+      "value": "fun {m n : ℕ} (A B : Matrix (Fin m) (Fin n) ℝ) => (A.transpose * B).trace"
+    },
+    {
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.layerPairing",
+      "type": "{L : ℕ} →\n  {h : Fin (L + 1) → ℕ} →\n    Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ →\n      SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h →\n        (l : Fin L) → (Fin (h l.succ) → Fin (h l.castSucc) → ℝ) → ℝ",
+      "value": "fun {L : ℕ} {h : Fin (L + 1) → ℕ} (R : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ)\n    (W : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) (l : Fin L)\n    (X : Fin (h l.succ) → Fin (h l.castSucc) → ℝ) =>\n  SchattenSteepestFlowDeepLinearNetworksEscapes.frob R\n    (SchattenSteepestFlowDeepLinearNetworksEscapes.net (Function.update W l X))"
+    },
+    {
+      "equations": [
+        {
+          "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.loss.eq_1",
+          "statement": "∀ {L : ℕ} {h : Fin (L + 1) → ℕ} (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (W : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.loss M W = SchattenSteepestFlowDeepLinearNetworksEscapes.schatten 2 (M - SchattenSteepestFlowDeepLinearNetworksEscapes.net W) ^ 2 / 2"
+        }
+      ],
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.loss",
+      "type": "{L : ℕ} →\n  {h : Fin (L + 1) → ℕ} →\n    Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h → ℝ",
+      "value": "fun {L : ℕ} {h : Fin (L + 1) → ℕ} (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ)\n    (W : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) =>\n  SchattenSteepestFlowDeepLinearNetworksEscapes.schatten 2 (M - SchattenSteepestFlowDeepLinearNetworksEscapes.net W) ^\n      2 /\n    2"
+    },
+    {
+      "equations": [
+        {
+          "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.net.eq_1",
+          "statement": "∀ {L : ℕ} {h : Fin (L + 1) → ℕ} (W : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.net W = Fin.induction 1 (fun (l : Fin L) (Q : Matrix (Fin (h l.castSucc)) (Fin (h 0)) ℝ) => (Matrix.of : (Fin (h l.succ) → Fin (h l.castSucc) → ℝ) → Matrix (Fin (h l.succ)) (Fin (h l.castSucc)) ℝ) (W l) * Q) (Fin.last L)"
+        }
+      ],
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.net",
+      "type": "{L : ℕ} →\n  {h : Fin (L + 1) → ℕ} →\n    SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h → Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ",
+      "value": "fun {L : ℕ} {h : Fin (L + 1) → ℕ} (W : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) =>\n  Fin.induction 1 (fun (l : Fin L) (Q : Matrix (Fin (h l.castSucc)) (Fin (h 0)) ℝ) => Matrix.of (W l) * Q) (Fin.last L)",
+      "value_typed": "fun {L : ℕ} {h : Fin (L + 1) → ℕ} (W : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) =>\n  Fin.induction 1\n    (fun (l : Fin L) (Q : Matrix (Fin (h l.castSucc)) (Fin (h 0)) ℝ) =>\n      (Matrix.of : (Fin (h l.succ) → Fin (h l.castSucc) → ℝ) → Matrix (Fin (h l.succ)) (Fin (h l.castSucc)) ℝ) (W l) *\n        Q)\n    (Fin.last L)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit",
+      "type": "{m n : ℕ} → ℕ → ℝ → ℝ → ℝ → Matrix (Fin m) (Fin 2) ℝ → Matrix (Fin n) (Fin 2) ℝ → Matrix (Fin m) (Fin n) ℝ",
+      "value": "fun {m n : ℕ} (L : ℕ) (p s₁ s₂ : ℝ) (U : Matrix (Fin m) (Fin 2) ℝ) (V : Matrix (Fin n) (Fin 2) ℝ) =>\n  (s₁ ^ (p / (p - ↑L)) + s₂ ^ (p / (p - ↑L))) ^ (-(↑L / p)) •\n    (U * Matrix.diagonal ![s₁ ^ (↑L / (p - ↑L)), s₂ ^ (↑L / (p - ↑L))] * V.transpose)",
+      "value_typed": "fun {m n : ℕ} (L : ℕ) (p s₁ s₂ : ℝ) (U : Matrix (Fin m) (Fin 2) ℝ) (V : Matrix (Fin n) (Fin 2) ℝ) =>\n  (s₁ ^ (p / (p - (↑L : ℝ))) + s₂ ^ (p / (p - (↑L : ℝ)))) ^ (-((↑L : ℝ) / p)) •\n    (U * Matrix.diagonal ![s₁ ^ ((↑L : ℝ) / (p - (↑L : ℝ))), s₂ ^ ((↑L : ℝ) / (p - (↑L : ℝ)))] * V.transpose)"
+    },
+    {
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.rotatedPairs",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin 2) ℝ → Matrix (Fin n) (Fin 2) ℝ → Set (Matrix (Fin m) (Fin n) ℝ)",
+      "value": "fun {m n : ℕ} (U : Matrix (Fin m) (Fin 2) ℝ) (V : Matrix (Fin n) (Fin 2) ℝ) =>\n  {B : Matrix (Fin m) (Fin n) ℝ | ∃ (x : Fin 2 → ℝ), x ⬝ᵥ x = 1 ∧ B = U * Matrix.vecMulVec x x * V.transpose}"
+    },
+    {
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.schatten",
+      "type": "{m n : ℕ} → ENNReal → Matrix (Fin m) (Fin n) ℝ → ℝ",
+      "value": "fun {m n : ℕ} (p : ENNReal) (A : Matrix (Fin m) (Fin n) ℝ) =>\n  if p = ⊤ then SchattenSteepestFlowDeepLinearNetworksEscapes.sval A 0\n  else (∑ i : Fin n, SchattenSteepestFlowDeepLinearNetworksEscapes.sval A ↑i ^ p.toReal) ^ (1 / p.toReal)",
+      "value_typed": "fun {m n : ℕ} (p : ENNReal) (A : Matrix (Fin m) (Fin n) ℝ) =>\n  if p = ⊤ then SchattenSteepestFlowDeepLinearNetworksEscapes.sval A 0\n  else (∑ i : Fin n, SchattenSteepestFlowDeepLinearNetworksEscapes.sval A (↑i : ℕ) ^ p.toReal) ^ (1 / p.toReal)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.sval.eq_1",
+          "statement": "∀ {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℝ) (i : ℕ), SchattenSteepestFlowDeepLinearNetworksEscapes.sval A i = (((Matrix.toEuclideanLin : Matrix (Fin m) (Fin n) ℝ → EuclideanSpace ℝ (Fin n) →ₗ[ℝ] EuclideanSpace ℝ (Fin m)) A).singularValues : ℕ → ℝ) i"
+        }
+      ],
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.sval",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → ℕ → ℝ",
+      "value": "fun {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℝ) (i : ℕ) => (Matrix.toEuclideanLin A).singularValues i",
+      "value_typed": "fun {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℝ) (i : ℕ) =>\n  (((Matrix.toEuclideanLin : Matrix (Fin m) (Fin n) ℝ → EuclideanSpace ℝ (Fin n) →ₗ[ℝ] EuclideanSpace ℝ (Fin m))\n          A).singularValues :\n      ℕ → ℝ)\n    i"
+    },
+    {
+      "equations": [
+        {
+          "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.topPair.eq_1",
+          "statement": "∀ {m n : ℕ} (U : Matrix (Fin m) (Fin 2) ℝ) (V : Matrix (Fin n) (Fin 2) ℝ), SchattenSteepestFlowDeepLinearNetworksEscapes.topPair U V = Matrix.vecMulVec (fun (i : Fin m) => U i 0) fun (j : Fin n) => V j 0"
+        }
+      ],
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.topPair",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin 2) ℝ → Matrix (Fin n) (Fin 2) ℝ → Matrix (Fin m) (Fin n) ℝ",
+      "value": "fun {m n : ℕ} (U : Matrix (Fin m) (Fin 2) ℝ) (V : Matrix (Fin n) (Fin 2) ℝ) =>\n  Matrix.vecMulVec (fun (i : Fin m) => U i 0) fun (j : Fin n) => V j 0"
+    },
+    {
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.topSingularProducts",
+      "type": "{m n : ℕ} → Matrix (Fin m) (Fin n) ℝ → Set (Matrix (Fin m) (Fin n) ℝ)",
+      "value": "fun {m n : ℕ} (M : Matrix (Fin m) (Fin n) ℝ) =>\n  {B : Matrix (Fin m) (Fin n) ℝ |\n    ∃ (a : Fin m → ℝ) (b : Fin n → ℝ),\n      a ⬝ᵥ a = 1 ∧\n        b ⬝ᵥ b = 1 ∧\n          M.mulVec b = SchattenSteepestFlowDeepLinearNetworksEscapes.sval M 0 • a ∧\n            M.transpose.mulVec a = SchattenSteepestFlowDeepLinearNetworksEscapes.sval M 0 • b ∧\n              B = Matrix.vecMulVec a b}"
+    },
+    {
+      "kind": "def",
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.velocity",
+      "type": "{L : ℕ} →\n  {h : Fin (L + 1) → ℕ} →\n    (ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) →\n      ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h",
+      "value": "fun {L : ℕ} {h : Fin (L + 1) → ℕ} (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) (t : ℝ) (l : Fin L)\n    (i : Fin (h l.succ)) (j : Fin (h l.castSucc)) =>\n  deriv (fun (τ : ℝ) => W τ l i j) t"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.early_flow_is_limit",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.loss",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_any_rank",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_equal",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_two_escape",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.schatten",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.schatten",
+      "details": [
+        "ENNReal.toReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_rank_one_threshold",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_threshold",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.small_starts_learn_top",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SchattenSteepestFlowDeepLinearNetworksEscapes.velocity",
+      "details": [
+        "deriv"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.early_flow_is_limit",
+      "statement": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ} (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (p : NNReal), 1 < p → ∀ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) (ε : ℕ → ℝ) (W : ℕ → ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), (∀ (n : ℕ), 0 < ε n) → Filter.Tendsto ε Filter.atTop (nhds 0) → (∀ (n : ℕ), SchattenSteepestFlowDeepLinearNetworksEscapes.Flow (↑p) M (W n) ∧ W n 0 = ε n • Wbar) → ∃ (φ : ℕ → ℕ) (Y : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), StrictMono φ ∧ SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p) M Y ∧ Y 0 = Wbar ∧ ∀ (T : ℝ), TendstoUniformlyOn (fun (n : ℕ) (x : ℝ) => (ε (φ n))⁻¹ • W (φ n) (ε (φ n) * x)) Y Filter.atTop (Set.Icc 0 T)",
+      "statement_sha256": "f8e4f6e8fbeff52abda31a9445679cb23ce33d08e21939643d6add6f5f4b2e82",
+      "statement_typed": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ} (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (p : NNReal), 1 < p → ∀ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) (ε : ℕ → ℝ) (W : ℕ → ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), (∀ (n : ℕ), 0 < ε n) → Filter.Tendsto ε Filter.atTop (nhds 0) → (∀ (n : ℕ), SchattenSteepestFlowDeepLinearNetworksEscapes.Flow (↑p : ENNReal) M (W n) ∧ W n 0 = ε n • Wbar) → ∃ (φ : ℕ → ℕ) (Y : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), StrictMono φ ∧ SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p : ENNReal) M Y ∧ Y 0 = Wbar ∧ ∀ (T : ℝ), TendstoUniformlyOn (fun (n : ℕ) (x : ℝ) => (ε (φ n))⁻¹ • W (φ n) (ε (φ n) * x)) Y Filter.atTop (Set.Icc 0 T)"
+    },
+    {
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.loss_derivative",
+      "statement": "∀ {L : ℕ} {h : Fin (L + 1) → ℕ} (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (W : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) (l : Fin L) (X : Fin (h l.succ) → Fin (h l.castSucc) → ℝ), HasDerivAt (fun (τ : ℝ) => SchattenSteepestFlowDeepLinearNetworksEscapes.loss M (Function.update W l (W l + τ • X))) (-SchattenSteepestFlowDeepLinearNetworksEscapes.layerPairing (M - SchattenSteepestFlowDeepLinearNetworksEscapes.net W) W l X) 0",
+      "statement_sha256": "e2e7c8c426d2a8eec8852af500ed8f4f3f36d599890aeb7e74309c6cf76ea21d"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → NNReal"
+      ],
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape",
+      "statement": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → p ≤ ↑L → ∀ (s₁ s₂ : ℝ), s₂ < s₁ → 0 < s₂ → ∀ (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ), U.transpose * U = 1 → V.transpose * V = 1 → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M = U * Matrix.diagonal ![s₁, s₂] * V.transpose → ∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p) Wbar → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p) M W → W 0 = Wbar → Filter.Tendsto (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) Filter.atTop (nhds (SchattenSteepestFlowDeepLinearNetworksEscapes.topPair U V))",
+      "statement_sha256": "1ccbe050dfdb3f949dfa984aa0e2d3ae47dcc7a91bec14b2991b2343c3bc7ed9",
+      "statement_typed": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → p ≤ (↑L : NNReal) → ∀ (s₁ s₂ : ℝ), s₂ < s₁ → 0 < s₂ → ∀ (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ), U.transpose * U = 1 → V.transpose * V = 1 → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M = U * Matrix.diagonal ![s₁, s₂] * V.transpose → ∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p : ENNReal) Wbar → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p : ENNReal) M W → W 0 = Wbar → Filter.Tendsto (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) Filter.atTop (nhds (SchattenSteepestFlowDeepLinearNetworksEscapes.topPair U V))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → NNReal"
+      ],
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_any_rank",
+      "statement": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → p ≤ 2 → p < ↑L → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M ≠ 0 → (∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p) Wbar → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p) M W → W 0 = Wbar → SchattenSteepestFlowDeepLinearNetworksEscapes.TendsToSet (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) (SchattenSteepestFlowDeepLinearNetworksEscapes.topSingularProducts M)) ∧ (SchattenSteepestFlowDeepLinearNetworksEscapes.sval M 1 < SchattenSteepestFlowDeepLinearNetworksEscapes.sval M 0 → ∀ (u : Fin (h (Fin.last L)) → ℝ) (v : Fin (h 0) → ℝ), u ⬝ᵥ u = 1 → v ⬝ᵥ v = 1 → M.mulVec v = SchattenSteepestFlowDeepLinearNetworksEscapes.sval M 0 • u → ∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p) Wbar → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p) M W → W 0 = Wbar → Filter.Tendsto (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) Filter.atTop (nhds (Matrix.vecMulVec u v)))",
+      "statement_sha256": "f5f45f0188a27a30dc23be0a9c1105121ce9685eb151d64987e3717780cba9cd",
+      "statement_typed": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → p ≤ 2 → p < (↑L : NNReal) → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M ≠ 0 → (∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p : ENNReal) Wbar → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p : ENNReal) M W → W 0 = Wbar → SchattenSteepestFlowDeepLinearNetworksEscapes.TendsToSet (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) (SchattenSteepestFlowDeepLinearNetworksEscapes.topSingularProducts M)) ∧ (SchattenSteepestFlowDeepLinearNetworksEscapes.sval M 1 < SchattenSteepestFlowDeepLinearNetworksEscapes.sval M 0 → ∀ (u : Fin (h (Fin.last L)) → ℝ) (v : Fin (h 0) → ℝ), u ⬝ᵥ u = 1 → v ⬝ᵥ v = 1 → M.mulVec v = SchattenSteepestFlowDeepLinearNetworksEscapes.sval M 0 • u → ∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p : ENNReal) Wbar → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p : ENNReal) M W → W 0 = Wbar → Filter.Tendsto (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) Filter.atTop (nhds (Matrix.vecMulVec u v)))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → NNReal"
+      ],
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_one_escape_equal",
+      "statement": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → p < ↑L → ∀ (s : ℝ), 0 < s → ∀ (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ), U.transpose * U = 1 → V.transpose * V = 1 → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M = U * Matrix.diagonal ![s, s] * V.transpose → ∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p) Wbar → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p) M W → W 0 = Wbar → SchattenSteepestFlowDeepLinearNetworksEscapes.TendsToSet (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) (SchattenSteepestFlowDeepLinearNetworksEscapes.rotatedPairs U V)",
+      "statement_sha256": "b36af2293d54db13b37eaa6e74d0d230ea8793c9c91c8d965272a9483fb797db",
+      "statement_typed": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → p < (↑L : NNReal) → ∀ (s : ℝ), 0 < s → ∀ (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ), U.transpose * U = 1 → V.transpose * V = 1 → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M = U * Matrix.diagonal ![s, s] * V.transpose → ∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p : ENNReal) Wbar → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p : ENNReal) M W → W 0 = Wbar → SchattenSteepestFlowDeepLinearNetworksEscapes.TendsToSet (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) (SchattenSteepestFlowDeepLinearNetworksEscapes.rotatedPairs U V)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → NNReal"
+      ],
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.rank_two_escape",
+      "statement": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), ↑L < p → ∀ (s₁ s₂ : ℝ), s₂ ≤ s₁ → 0 < s₂ → ∀ (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ), U.transpose * U = 1 → V.transpose * V = 1 → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M = U * Matrix.diagonal ![s₁, s₂] * V.transpose → 0 < MeasureTheory.volume {Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h | SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p) Wbar ∧ s₁ < SchattenSteepestFlowDeepLinearNetworksEscapes.frob M (SchattenSteepestFlowDeepLinearNetworksEscapes.net Wbar)} ∧ (∀ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p) Wbar → s₁ < SchattenSteepestFlowDeepLinearNetworksEscapes.frob M (SchattenSteepestFlowDeepLinearNetworksEscapes.net Wbar) → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p) M W → W 0 = Wbar → Filter.Tendsto (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) Filter.atTop (nhds (SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit L (↑p) s₁ s₂ U V))) ∧ (SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit L (↑p) s₁ s₂ U V).rank = 2",
+      "statement_sha256": "8b77816d0c08cd18bd0d093b4784fcde6c56739464854ac8cf7c806c6dd3800f",
+      "statement_typed": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), (↑L : NNReal) < p → ∀ (s₁ s₂ : ℝ), s₂ ≤ s₁ → 0 < s₂ → ∀ (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ), U.transpose * U = 1 → V.transpose * V = 1 → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M = U * Matrix.diagonal ![s₁, s₂] * V.transpose → 0 < (MeasureTheory.volume : Set (SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h) → ENNReal) {Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h | SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p : ENNReal) Wbar ∧ s₁ < SchattenSteepestFlowDeepLinearNetworksEscapes.frob M (SchattenSteepestFlowDeepLinearNetworksEscapes.net Wbar)} ∧ (∀ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p : ENNReal) Wbar → s₁ < SchattenSteepestFlowDeepLinearNetworksEscapes.frob M (SchattenSteepestFlowDeepLinearNetworksEscapes.net Wbar) → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p : ENNReal) M W → W 0 = Wbar → Filter.Tendsto (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) Filter.atTop (nhds (SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit L (↑p : ℝ) s₁ s₂ U V))) ∧ (SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit L (↑p : ℝ) s₁ s₂ U V).rank = 2"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → NNReal",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_rank_one_threshold",
+      "statement": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → ∀ (s₁ s₂ : ℝ), s₂ < s₁ → 0 < s₂ → ∀ (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ), U.transpose * U = 1 → V.transpose * V = 1 → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M = U * Matrix.diagonal ![s₁, s₂] * V.transpose → ((∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p) Wbar → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p) M W → W 0 = Wbar → Filter.Tendsto (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) Filter.atTop (nhds (SchattenSteepestFlowDeepLinearNetworksEscapes.topPair U V))) ↔ p ≤ ↑L) ∧ (↑L < p → (SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit L (↑p) s₁ s₂ U V).rank = 2 ∧ ∃ (O : Set (SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h)), IsOpen O ∧ O.Nonempty ∧ (∀ Wbar ∈ O, SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p) Wbar) ∧ ∀ Wbar ∈ O, ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p) M W → W 0 = Wbar → Filter.Tendsto (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) Filter.atTop (nhds (SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit L (↑p) s₁ s₂ U V))) ∧ (p ≤ ↑L → ∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p) Wbar → ∀ η > 0, ∃ ε₀ > 0, ∀ ε ∈ Set.Ioo 0 ε₀, ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.Flow (↑p) M W → W 0 = ε • Wbar → ∀ (t : ℝ), 0 ≤ t → t ≤ (s₁ - s₂) ^ (1 / ↑L) → SchattenSteepestFlowDeepLinearNetworksEscapes.schatten 2 (SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t) - t ^ L • SchattenSteepestFlowDeepLinearNetworksEscapes.topPair U V) ≤ η)",
+      "statement_sha256": "ec47700fb09841c66b0ff0d904a2ba49b6888ab33a007ed32cfbf2f6eefc2db4",
+      "statement_typed": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → ∀ (s₁ s₂ : ℝ), s₂ < s₁ → 0 < s₂ → ∀ (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ), U.transpose * U = 1 → V.transpose * V = 1 → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M = U * Matrix.diagonal ![s₁, s₂] * V.transpose → ((∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p : ENNReal) Wbar → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p : ENNReal) M W → W 0 = Wbar → Filter.Tendsto (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) Filter.atTop (nhds (SchattenSteepestFlowDeepLinearNetworksEscapes.topPair U V))) ↔ p ≤ (↑L : NNReal)) ∧ ((↑L : NNReal) < p → (SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit L (↑p : ℝ) s₁ s₂ U V).rank = 2 ∧ ∃ (O : Set (SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h)), IsOpen O ∧ O.Nonempty ∧ (∀ Wbar ∈ O, SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p : ENNReal) Wbar) ∧ ∀ Wbar ∈ O, ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p : ENNReal) M W → W 0 = Wbar → Filter.Tendsto (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) Filter.atTop (nhds (SchattenSteepestFlowDeepLinearNetworksEscapes.rankTwoLimit L (↑p : ℝ) s₁ s₂ U V))) ∧ (p ≤ (↑L : NNReal) → ∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p : ENNReal) Wbar → ∀ η > 0, ∃ ε₀ > 0, ∀ ε ∈ Set.Ioo 0 ε₀, ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.Flow (↑p : ENNReal) M W → W 0 = ε • Wbar → ∀ (t : ℝ), 0 ≤ t → t ≤ (s₁ - s₂) ^ (1 / (↑L : ℝ)) → SchattenSteepestFlowDeepLinearNetworksEscapes.schatten 2 (SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t) - t ^ L • SchattenSteepestFlowDeepLinearNetworksEscapes.topPair U V) ≤ η)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → NNReal"
+      ],
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.sharp_threshold",
+      "statement": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → ∀ (s₁ s₂ : ℝ), s₂ < s₁ → 0 < s₂ → ∀ (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ), U.transpose * U = 1 → V.transpose * V = 1 → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M = U * Matrix.diagonal ![s₁, s₂] * V.transpose → ((∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p) Wbar → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p) M W → W 0 = Wbar → Filter.Tendsto (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) Filter.atTop (nhds (SchattenSteepestFlowDeepLinearNetworksEscapes.topPair U V))) ↔ p ≤ ↑L)",
+      "statement_sha256": "24f6f3500a08f0ab12b851e544aaba6989379dd2bfdf40a98097982443a3480a",
+      "statement_typed": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → ∀ (s₁ s₂ : ℝ), s₂ < s₁ → 0 < s₂ → ∀ (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ), U.transpose * U = 1 → V.transpose * V = 1 → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M = U * Matrix.diagonal ![s₁, s₂] * V.transpose → ((∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p : ENNReal) Wbar → ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p : ENNReal) M W → W 0 = Wbar → Filter.Tendsto (fun (t : ℝ) => (t ^ L)⁻¹ • SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t)) Filter.atTop (nhds (SchattenSteepestFlowDeepLinearNetworksEscapes.topPair U V))) ↔ p ≤ (↑L : NNReal))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → NNReal",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.small_starts_learn_top",
+      "statement": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → p ≤ ↑L → ∀ (s₁ s₂ : ℝ), s₂ < s₁ → 0 < s₂ → ∀ (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ), U.transpose * U = 1 → V.transpose * V = 1 → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M = U * Matrix.diagonal ![s₁, s₂] * V.transpose → (∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p) Wbar → ∀ η > 0, ∃ ε₀ > 0, ∀ ε ∈ Set.Ioo 0 ε₀, ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.Flow (↑p) M W → W 0 = ε • Wbar → (∀ (t : ℝ), 0 ≤ t → t ≤ (s₁ - s₂) ^ (1 / ↑L) → SchattenSteepestFlowDeepLinearNetworksEscapes.schatten 2 (SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t) - t ^ L • SchattenSteepestFlowDeepLinearNetworksEscapes.topPair U V) ≤ η) ∧ SchattenSteepestFlowDeepLinearNetworksEscapes.schatten 2 (M - SchattenSteepestFlowDeepLinearNetworksEscapes.net (W ((s₁ - s₂) ^ (1 / ↑L))) - s₂ • (U * V.transpose)) ≤ η) ∧ ∀ (i : ℕ), SchattenSteepestFlowDeepLinearNetworksEscapes.sval (s₂ • (U * V.transpose)) i = if i < 2 then s₂ else 0",
+      "statement_sha256": "4b4cfa975f2173df4d0472e16a6a1870432cb4163838f7223668c7c65f6fc20e",
+      "statement_typed": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → p ≤ (↑L : NNReal) → ∀ (s₁ s₂ : ℝ), s₂ < s₁ → 0 < s₂ → ∀ (U : Matrix (Fin (h (Fin.last L))) (Fin 2) ℝ) (V : Matrix (Fin (h 0)) (Fin 2) ℝ), U.transpose * U = 1 → V.transpose * V = 1 → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M = U * Matrix.diagonal ![s₁, s₂] * V.transpose → (∀ᵐ (Wbar : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p : ENNReal) Wbar → ∀ η > 0, ∃ ε₀ > 0, ∀ ε ∈ Set.Ioo 0 ε₀, ∀ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.Flow (↑p : ENNReal) M W → W 0 = ε • Wbar → (∀ (t : ℝ), 0 ≤ t → t ≤ (s₁ - s₂) ^ (1 / (↑L : ℝ)) → SchattenSteepestFlowDeepLinearNetworksEscapes.schatten 2 (SchattenSteepestFlowDeepLinearNetworksEscapes.net (W t) - t ^ L • SchattenSteepestFlowDeepLinearNetworksEscapes.topPair U V) ≤ η) ∧ SchattenSteepestFlowDeepLinearNetworksEscapes.schatten 2 (M - SchattenSteepestFlowDeepLinearNetworksEscapes.net (W ((s₁ - s₂) ^ (1 / (↑L : ℝ)))) - s₂ • (U * V.transpose)) ≤ η) ∧ ∀ (i : ℕ), SchattenSteepestFlowDeepLinearNetworksEscapes.sval (s₂ • (U * V.transpose)) i = if i < 2 then s₂ else 0"
+    },
+    {
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.solutions_exist",
+      "statement": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ} (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (p : NNReal), 1 < p → ∀ (W₀ : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), (∃ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.Flow (↑p) M W ∧ W 0 = W₀) ∧ ∃ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p) M W ∧ W 0 = W₀",
+      "statement_sha256": "d5a9cfe79434a9679801c078df3010570c8a3e0c2e8ce071878927098de15246",
+      "statement_typed": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ} (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ) (p : NNReal), 1 < p → ∀ (W₀ : SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), (∃ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.Flow (↑p : ENNReal) M W ∧ W 0 = W₀) ∧ ∃ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p : ENNReal) M W ∧ W 0 = W₀"
+    },
+    {
+      "name": "SchattenSteepestFlowDeepLinearNetworksEscapes.solutions_not_unique",
+      "statement": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M ≠ 0 → SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p) 0 ∧ ((SchattenSteepestFlowDeepLinearNetworksEscapes.Flow (↑p) M fun (x : ℝ) => 0) ∧ ∃ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.Flow (↑p) M W ∧ W 0 = 0 ∧ ∃ (t : ℝ), 0 ≤ t ∧ W t ≠ 0) ∧ (SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p) M fun (x : ℝ) => 0) ∧ ∃ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p) M W ∧ W 0 = 0 ∧ ∃ (t : ℝ), 0 ≤ t ∧ W t ≠ 0",
+      "statement_sha256": "c33e050e472edb8376313bac67bdd68178ace646e3baa76b3ff651f07060f3a8",
+      "statement_typed": "∀ {L : ℕ}, 2 ≤ L → ∀ {h : Fin (L + 1) → ℕ}, (∀ (k : Fin (L + 1)), k ≠ 0 → k ≠ Fin.last L → 2 ≤ h k) → ∀ (p : NNReal), 1 < p → ∀ (M : Matrix (Fin (h (Fin.last L))) (Fin (h 0)) ℝ), M ≠ 0 → SchattenSteepestFlowDeepLinearNetworksEscapes.UnitStart (↑p : ENNReal) 0 ∧ ((SchattenSteepestFlowDeepLinearNetworksEscapes.Flow (↑p : ENNReal) M fun (x : ℝ) => 0) ∧ ∃ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.Flow (↑p : ENNReal) M W ∧ W 0 = 0 ∧ ∃ (t : ℝ), 0 ≤ t ∧ W t ≠ 0) ∧ (SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p : ENNReal) M fun (x : ℝ) => 0) ∧ ∃ (W : ℝ → SchattenSteepestFlowDeepLinearNetworksEscapes.Layers h), SchattenSteepestFlowDeepLinearNetworksEscapes.EarlyFlow (↑p : ENNReal) M W ∧ W 0 = 0 ∧ ∃ (t : ℝ), 0 ≤ t ∧ W t ≠ 0"
+    }
+  ]
+}
