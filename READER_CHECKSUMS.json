@@ -1,6 +1,6 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages.",
   "files": [
     {
       "path": "CITATION.cff",
@@ -14,7 +14,7 @@
       "path": "README.md",
       "source_sha256": "7bf62f5a705d0e576adc1c162f98154f1044789d74c9452441e03299ead647bc",
       "source_lines": 89,
-      "reader_sha256": "e859fcd41ddebafec643f7ac755af9be611cc39486a7a6b85f53d50f2a4e97b5",
+      "reader_sha256": "37c1838c82cfb081f1b8baa2b31cbbea0a95880cf7559f019d80455ce3b1c625",
       "reader_lines": 91,
       "summary": "reader checksum note added"
     },
